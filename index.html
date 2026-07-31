@@ -1,0 +1,1447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recalibrate · A San Pedro retreat in Pedralva, Algarve · 12 to 19 October 2026</title>
+<meta name="description" content="An 8-day San Pedro (Huachuma) retreat at Pedralva, Aljezur, on the Algarve coast of Portugal. Three ceremonies in open nature, integration days, ocean and lake, plant-based table. 12 to 19 October 2026, 8 places.">
+<meta property="og:title" content="Recalibrate · Come back to yourself">
+<meta property="og:description" content="An 8-day San Pedro retreat on the Algarve coast. Three ceremonies, integration, ocean and lake. 12 to 19 October 2026, 8 places.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://recalibrate-retreat.netlify.app/">
+<meta property="og:image" content="https://recalibrate-retreat.netlify.app/images/skybg.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Recalibrate · San Pedro retreat at Pedralva",
+  "description": "An 8-day plant-medicine retreat with three San Pedro (Huachuma) ceremonies held in open nature, integration days, bodywork, sound healing, ocean and lake days, and a plant-based table. Pedralva, Aljezur, Algarve, Portugal.",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-19",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+    "@type": "Place",
+    "name": "Aldeia da Pedralva",
+    "address": { "@type": "PostalAddress", "addressLocality": "Aljezur", "addressRegion": "Algarve", "addressCountry": "PT" }
+  },
+  "image": "https://recalibrate-retreat.netlify.app/images/skybg.jpg",
+  "offers": {
+    "@type": "Offer",
+    "price": "5555",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/LimitedAvailability",
+    "url": "https://recalibrate-retreat.netlify.app/#apply"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=boska@300,400,500,1,2&f[]=general-sans@300,400,500,600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --sans:'General Sans',-apple-system,BlinkMacSystemFont,sans-serif;
+  --serif:'Boska','Iowan Old Style',Georgia,serif;
+  --rail:104px;
+  --green:#7E9A6B; --green-deep:#647F54; --paper:#F2F0EF; --ink:#1E2421;
+}
+html,body{margin:0;padding:0}
+body{font-family:var(--sans);background:#0c0e0c;color:#fff;-webkit-font-smoothing:antialiased}
+
+/* HERO (pinned) */
+.hero{position:relative;height:100vh;height:100dvh;width:100%;overflow:hidden;
+  background:url('images/skybg_blur.jpg') center 36%/cover no-repeat;
+  display:flex;align-items:center;justify-content:center;padding:6.5vh 7.5vw}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(160deg,rgba(14,22,40,.42) 0%,rgba(12,16,24,.5) 100%)}
+
+.card{position:relative;width:100%;max-width:1380px;height:86vh;height:86dvh;border-radius:22px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.42);
+  box-shadow:0 50px 130px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.5);
+  perspective:1500px;}
+
+.scene-bg{position:absolute;inset:0;background:url('images/skybg.jpg') center 40%/cover no-repeat;z-index:1;transform-origin:58% 56%;animation:heroKen 17s ease-in-out infinite alternate}
+@keyframes heroKen{0%{transform:scale(1.03)}100%{transform:scale(1.42) translate(-2.2%,-1.8%)}}
+/* hero breathing zoom always plays (owner request) */
+.hero-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 44%;z-index:1;pointer-events:none}
+.hero-scrim{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(80% 60% at 50% 40%, rgba(14,24,44,.42), rgba(14,24,44,.08) 60%, transparent 76%),linear-gradient(180deg, rgba(10,20,40,.36) 0%, rgba(10,20,40,.06) 26%, transparent 40%)}
+
+/* the ghost word: tall, transparent, fading down into the treeline */
+.ghost{position:absolute;left:0;right:0;top:30%;padding:0 4%;text-align:center;z-index:2;white-space:nowrap;pointer-events:none;user-select:none}
+.ghost .letter{display:inline-block;
+  font-family:var(--sans);font-weight:600;font-size:clamp(40px,9.6vw,174px);line-height:.96;letter-spacing:-.015em;
+  background:linear-gradient(180deg,rgba(250,245,235,.98) 22%,rgba(228,214,193,.92) 98%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 2px 1px rgba(16,24,38,.5)) drop-shadow(0 10px 26px rgba(0,0,0,.5));}
+
+/* same photo on top, masked to reveal only below the hillline -> occludes lower half of letters */
+.scene-fg{position:absolute;inset:0;background:url('images/fg.webp') center 36%/cover no-repeat;z-index:3}
+.scene-shade{position:absolute;inset:0;z-index:3;pointer-events:none;
+  background:linear-gradient(to bottom,rgba(0,0,0,.22) 0%,transparent 26%,transparent 50%,rgba(8,11,9,.66) 100%)}
+/* golden-hour: deepen + enrich the upper sky (multiply keeps the blue crisp, darkens for word contrast) */
+.scene-sky{position:absolute;inset:0;z-index:3;pointer-events:none;mix-blend-mode:multiply;
+  background:linear-gradient(180deg, rgba(44,84,150,.60) 0%, rgba(70,104,158,.26) 24%, rgba(120,140,150,.05) 42%, transparent 52%)}
+/* warm horizon glow sitting just above the treeline, screen-blended so it actually glows */
+.scene-warm{position:absolute;inset:0;z-index:3;pointer-events:none;mix-blend-mode:screen;
+  background:
+    linear-gradient(0deg, transparent 40%, rgba(255,168,86,.40) 54%, rgba(255,196,120,.16) 62%, transparent 72%),
+    radial-gradient(58% 70% at 5% 46%, rgba(255,198,126,.52), rgba(255,168,92,.12) 42%, transparent 60%)}
+/* soft-lens vignette: gentle edge fall-off + a touch more ground behind the word for contrast */
+.scene-vignette{position:absolute;inset:0;z-index:3;pointer-events:none;
+  background:radial-gradient(130% 125% at 44% 40%, transparent 52%, rgba(28,16,8,.30) 82%, rgba(20,12,6,.5) 100%)}
+
+.ui{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;justify-content:space-between;padding:30px 40px 28px}
+.nav{display:flex;align-items:center;justify-content:flex-end;gap:24px}
+.wordmark{font-family:var(--serif);font-style:italic;font-size:22px;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.nav-links{display:flex;gap:30px}
+.nav-links a{color:rgba(255,255,255,.92);text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.footer{display:flex;align-items:center;justify-content:space-between}
+.dates{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.82);text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.social{display:flex;gap:18px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.social a{color:rgba(255,255,255,.85);text-decoration:none}
+
+.center{position:absolute;left:0;right:0;bottom:19%;text-align:center;z-index:5;display:flex;flex-direction:column;align-items:center;gap:22px}
+.kicker{font-size:11px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.85);text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.headline{font-family:var(--serif);font-style:italic;font-size:clamp(26px,3.6vw,46px);color:#fff;text-shadow:0 2px 22px rgba(0,0,0,.45)}
+.cta{display:inline-flex;align-items:center;gap:12px;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:40px;padding:15px 30px;font-size:13px;font-weight:700;letter-spacing:.06em;cursor:pointer;text-decoration:none;
+  background:rgba(255,255,255,.13);backdrop-filter:blur(10px) saturate(160%);backdrop-filter:blur(10px) saturate(160%) url(#lg);-webkit-backdrop-filter:blur(10px) saturate(160%);
+  box-shadow:0 8px 26px rgba(0,0,0,.3),inset 0 1px 1px rgba(255,255,255,.6);transition:transform .2s,background .2s}
+.cta:hover{transform:translateY(-2px);background:rgba(255,255,255,.2)}
+.cta .ring{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;border:1px solid rgba(255,255,255,.65);font-size:13px}
+
+.scrollhint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:6;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.7);animation:bob 2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+
+/* SECTION after the hero (gives the pin somewhere to scroll, and reveals content) */
+.next{position:relative;background:var(--green-deep);color:var(--paper);padding:18vh 8vw 16vh;min-height:100vh;display:flex;flex-direction:column;justify-content:center;gap:26px}
+.next .eyebrow{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:#C8D2BF}
+.next h2{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(30px,5vw,66px);line-height:1.05;max-width:16ch}
+.next p{font-family:var(--serif);font-size:clamp(18px,2vw,23px);line-height:1.55;max-width:62ch;color:rgba(242,240,239,.84)}
+.next .ed{display:flex;gap:40px;flex-wrap:wrap;margin-top:18px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#C8D2BF}
+
+.note{background:#0c0e0c;color:rgba(255,255,255,.45);font-family:var(--serif);font-style:italic;font-size:15px;padding:30px 8vw}
+
+@media(max-width:760px){.nav-links{display:none}.card{height:90vh;height:90dvh}.ui{padding:22px}}
+
+/* ===== WEBSITE BODY (light editorial, below the hero) ===== */
+.site-body{background:#FFFFFF;color:#1E2421;overflow-x:clip}
+@media(min-width:761px){.site-body{padding-right:var(--rail)}}
+.site-body .section{padding:84px 0}
+.site-body .section.alt{background:#FAFAFA;border-top:1px solid #EEEDEA;border-bottom:1px solid #EEEDEA}
+.col{max-width:1100px;margin:0 auto;padding:0 40px}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#56694A;margin-bottom:16px}
+.h2{font-family:var(--serif);font-weight:500;font-size:clamp(33px,4.5vw,54px);line-height:1.08;color:#1E2421;letter-spacing:0;margin-bottom:24px}
+.h2 em{font-style:italic;color:#647F54}
+.lede{font-family:var(--serif);font-size:23px;line-height:1.5;color:#2E342F;margin-bottom:18px}
+.lede em{font-style:italic;color:#647F54}
+.site-body .section p{margin-bottom:18px;max-width:820px;color:#4A504B}
+.site-body .section p strong{color:#1E2421}
+.site-body em{color:#647F54;font-style:italic}
+.intimate{font-family:var(--serif);font-style:italic;font-size:21px;color:#647F54}
+.twoup{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:100%;max-width:1620px;margin:18px auto;padding:0 18px}
+.twoup .cell{position:relative;height:min(62vh,560px);overflow:hidden;border-radius:12px;box-shadow:0 26px 50px -18px rgba(0,0,0,.42);cursor:zoom-in;transition:transform .4s ease,box-shadow .4s ease}
+.twoup .cell:hover{transform:translateY(-6px);box-shadow:0 44px 72px -18px rgba(0,0,0,.52)}
+.twoup .cell img{width:100%;height:100%;object-fit:cover;filter:saturate(1.08) contrast(1.05) brightness(1.015)}
+.twoup .cell::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,transparent 58%,rgba(0,0,0,.5))}
+.twoup .cap{position:absolute;bottom:22px;left:26px;color:#fff;font-family:var(--serif);font-style:italic;font-size:19px;text-shadow:0 1px 12px rgba(0,0,0,.6);z-index:2;pointer-events:none}
+.feature{position:relative;max-width:1500px;width:calc(100% - 56px);margin:48px auto;height:min(72vh,660px);overflow:hidden;border-radius:12px;box-shadow:0 30px 60px -18px rgba(0,0,0,.45);cursor:zoom-in;transition:transform .4s ease,box-shadow .4s ease}
+.feature:hover{transform:translateY(-6px);box-shadow:0 48px 80px -18px rgba(0,0,0,.55)}
+.feature img{width:100%;height:100%;object-fit:cover;filter:saturate(1.08) contrast(1.05) brightness(1.015)}
+.feature::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,transparent 60%,rgba(0,0,0,.5))}
+.feature-cap{position:absolute;bottom:0;left:0;right:0;z-index:2;pointer-events:none}
+.feature-cap-inner{max-width:1320px;margin:0 auto;padding:0 56px 40px;color:#fff;font-family:var(--serif);font-style:italic;font-size:clamp(18px,2vw,26px);text-shadow:0 2px 16px rgba(0,0,0,.6)}
+.journey{margin-top:20px}
+.j-day{display:flex;gap:38px;padding:30px 0;border-top:1px solid #E5E2DC;align-items:flex-start}
+.j-day:last-child{border-bottom:1px solid #E5E2DC}
+.j-num{flex:0 0 auto;min-width:108px;overflow:hidden;padding-bottom:4px}
+.j-num i{display:block;font-style:normal;font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#9aa896;margin-bottom:5px}
+.j-num span{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(32px,3.8vw,54px);line-height:.9;color:#7E9A6B;letter-spacing:-.02em}
+.j-num span .j-char{display:inline-block;will-change:transform}
+.j-txt{overflow:hidden;max-width:740px;padding-bottom:4px}
+.j-line{display:block;font-size:16.5px;line-height:1.62;color:#4A504B}
+.j-line strong{color:#1E2421}
+.inc{display:grid;grid-template-columns:1fr 1fr;gap:0 50px;max-width:900px}
+.inc li{list-style:none;padding:12px 0 12px 28px;position:relative;border-bottom:1px solid #E5E2DC;font-size:15.5px;color:#4A504B}
+.inc li::before{content:'✓';position:absolute;left:0;color:#7E9A6B;font-weight:700}
+.inc.no li::before{content:'·';color:#898989;font-size:20px;top:8px}
+.pricecard{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(135deg,rgba(126,154,107,.09),rgba(178,172,136,.09));border:1px solid #C8D2BF;border-radius:16px;padding:40px 44px;margin-top:30px}
+.pricecard .big{font-family:var(--serif);font-weight:700;font-size:58px;color:#647F54;letter-spacing:-.02em;line-height:1}
+.pricecard .big small{display:block;font-family:var(--sans);font-size:13px;font-weight:600;color:#898989;letter-spacing:.06em;text-transform:uppercase;margin-top:7px}
+.pricecard .cta{background:linear-gradient(rgba(126,154,107,.92),rgba(100,127,84,.92))}
+.guides{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:8px;align-items:stretch}
+.guides .guide{height:100%}
+.guide-quote{margin:14px 0 0!important;padding-left:14px;border-left:2px solid #C8D2BF;font-family:var(--serif);font-style:italic;color:#647F54;font-size:15.5px;line-height:1.5}
+.gphoto{display:block;cursor:zoom-in;margin-bottom:20px;border-radius:10px;overflow:hidden;box-shadow:0 20px 44px -22px rgba(0,0,0,.4)}
+.guide-photo{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.guide-photo--tall{object-position:center 12%}
+.rev-photo{flex:0 0 min(400px,74vw)!important;aspect-ratio:3/4!important}
+.rev-card{flex:0 0 min(500px,84vw);min-height:380px;scroll-snap-align:start;background:#fff;border:1px solid #D6D3CD;border-radius:12px;padding:34px 36px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 26px 50px -22px rgba(0,0,0,.28)}
+.rev-stars{color:#C6A24C;letter-spacing:2px;font-size:14px;margin-bottom:15px}
+.rev-text{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.5vw,18px);line-height:1.6;color:#3A403A;margin:0 0 14px}
+.rev-more{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#56694A;background:none;border:none;cursor:pointer;padding:0;align-self:flex-start}
+.rev-more:hover{color:#3d5638;text-decoration:underline}
+.rev-name{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#56694A;margin-top:16px}
+.rev-dots{display:flex;gap:2px;justify-content:center;margin-top:30px}
+.rev-dots button{width:24px;height:24px;border:none;background:transparent;cursor:pointer;padding:0;position:relative}
+.rev-dots button::before{content:"";position:absolute;inset:8px;border-radius:50%;background:#D6D3CD;transition:background .3s ease,inset .3s ease,border-radius .3s ease}
+.rev-dots button.on::before{background:#647F54;inset:8px 1px;border-radius:4px}
+.apply-toggle{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(rgba(126,154,107,.96),rgba(100,127,84,.96));color:#fff;border:none;border-radius:40px;padding:15px 30px;font-size:13px;font-weight:700;letter-spacing:.06em;cursor:pointer;margin-top:6px;transition:filter .25s ease}
+.apply-toggle:hover{filter:brightness(1.06)}
+.revmodal{display:none;position:fixed;inset:0;z-index:2000;background:rgba(20,26,20,.62);align-items:center;justify-content:center;padding:5vh 5vw}
+.revmodal.open{display:flex}
+.revmodal-card{background:#fff;border-radius:16px;max-width:640px;max-height:86vh;overflow:auto;padding:44px 46px;box-shadow:0 50px 120px rgba(0,0,0,.5)}
+.revmodal-card p{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.66;color:#3A403A;margin:0 0 16px}
+.revmodal-close{margin-top:6px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#647F54;background:none;border:none;cursor:pointer}
+.guide{background:#fff;border:1px solid #D6D3CD;border-radius:14px;padding:28px 30px}
+.guide h3{font-family:var(--serif);font-size:23px;color:#1E2421;margin-bottom:5px}
+.guide .role{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#56694A;margin-bottom:14px}
+.guide p{font-size:15px;line-height:1.62;margin:0 0 12px;max-width:none;color:#4A504B}
+.guide p:last-child{margin-bottom:0}
+.guide em{color:#647F54;font-style:italic}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.tag{background:#fff;border:1px solid #D6D3CD;border-radius:30px;padding:8px 16px;font-size:12.5px;color:#2E342F}
+.disclaimer{font-size:15.5px;line-height:1.62;color:#4A504B;font-style:normal;font-family:var(--serif);margin-top:34px;padding-top:22px;border-top:1px solid #E5E2DC;max-width:900px}
+.med-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin:8px 0 26px;max-width:1040px}
+.med-grid p{font-size:17.5px;line-height:1.66;max-width:none;margin-bottom:0;color:#3A403A}
+.med-close{font-size:19px;line-height:1.6;color:#2E342F;font-family:var(--serif);max-width:900px}
+.med-close em{font-style:italic;color:#647F54}
+@media(max-width:760px){.med-grid{grid-template-columns:1fr;gap:0}.med-grid p{margin-bottom:16px}.med-close{font-size:18px}}
+.site-foot{background:#1E2421;color:#C8D2BF;text-align:center;padding:60px 24px}
+.site-foot .fw{font-family:var(--serif);font-style:italic;font-size:26px;color:#F2F0EF;margin-bottom:8px}
+.site-foot .fs{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#8a9a86}
+@media(max-width:760px){.twoup{grid-template-columns:1fr}.twoup .cell{height:54vh}.inc{grid-template-columns:1fr}.guides{grid-template-columns:1fr}}
+
+/* ===== Editorial magazine layout ===== */
+.masthead{max-width:1200px;margin:0 auto;padding:90px 40px 20px;display:flex;justify-content:space-between;align-items:flex-start;gap:30px;flex-wrap:wrap}
+.masthead .mh-l h1{font-family:var(--sans);font-weight:800;font-size:clamp(26px,3.2vw,42px);line-height:1.05;letter-spacing:-.01em;color:#1E2421;text-transform:uppercase;border-left:2px solid #7E9A6B;padding-left:18px}
+.masthead .sub{font-size:13px;letter-spacing:.04em;color:#4A504B;border-left:1px solid #C8D2BF;padding-left:14px;margin-top:16px;line-height:1.5}
+.masthead .mnav{display:flex;gap:14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#4A504B;align-items:center}
+.masthead .mnav .pill{border:1px solid #C8D2BF;border-radius:30px;padding:8px 16px;color:#56694A}
+.row{max-width:1200px;margin:0 auto;padding:64px 40px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.row.flip .txt{order:2}.row.flip .fig{order:1}
+.coord{font-family:var(--sans);font-size:12px;letter-spacing:.16em;color:#66755F;margin-bottom:14px}
+.readmore{display:inline-block;margin-top:16px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#56694A;text-decoration:none;border-bottom:1px solid #56694A;padding-bottom:3px;cursor:pointer}
+.more-text{overflow:hidden;max-height:0;opacity:0;transition:max-height .55s ease,opacity .4s ease}
+.more-text.open{max-height:460px;opacity:1;margin-top:14px}
+.more-text p{margin-bottom:0}
+.guide .more-text.open{max-height:900px}
+.guide .more-text p+p{margin-top:14px}
+.fig{position:relative}
+.fig .img{position:relative;overflow:hidden;cursor:zoom-in;aspect-ratio:4/5;box-shadow:0 26px 50px -20px rgba(0,0,0,.42)}
+.fig .img img{width:100%;height:100%;object-fit:cover;filter:saturate(1.08) contrast(1.05)}
+.fig .frame{position:absolute;inset:20px -20px -20px 20px;border:1px solid #B2AC88;z-index:-1}
+.fig .vlabel{position:absolute;top:16px;right:-7px;writing-mode:vertical-rl;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#647F54;background:#FFFFFF;padding:10px 4px}
+.fig .gps{position:absolute;top:16px;left:16px;font-family:var(--sans);font-size:11px;letter-spacing:.12em;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.fig .tagbox{position:absolute;left:16px;bottom:16px;border:1px solid rgba(255,255,255,.85);color:#fff;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:7px 13px;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.circ-row{max-width:1200px;margin:0 auto;padding:64px 40px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.circ-row{position:relative;max-width:none;width:100%;margin:0;padding:88px 0;min-height:min(720px,50vw);display:flex;align-items:center;z-index:6}
+.circ{position:absolute;left:calc(min(680px,46vw) * -0.20);top:50%;transform:translateY(-50%);width:min(680px,46vw);aspect-ratio:1;margin:0;z-index:6}
+.circ-wrap{max-width:1200px;margin:0 auto;padding:0 40px;width:100%;display:flex}
+.circ-row .txt{width:min(540px,48%);margin-left:auto;margin-right:0}
+.circ-row .txt p{margin-bottom:16px}
+.circ-row .txt p:last-child{margin-bottom:0}
+@media(max-width:760px){.circ-wrap{display:block;padding:0;max-width:none}}
+.row .txt p{margin-bottom:16px}
+.row .txt p:last-of-type{margin-bottom:0}
+.care{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:38px}
+.care-item{background:#fff;border:1px solid #E5E2DC;border-radius:14px;padding:30px 28px}
+.care-n{font-family:var(--serif);font-weight:500;font-size:15px;letter-spacing:.04em;color:#56694A;margin-bottom:14px}
+.care-item h3{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.15;color:#1E2421;margin-bottom:10px}
+.care-item p{font-size:15px;line-height:1.62;color:#4A504B;margin:0;max-width:none}
+@media(max-width:760px){.care{grid-template-columns:1fr;gap:14px}}
+.circ-halo{position:absolute;inset:-5%;border-radius:50%;background:radial-gradient(closest-side, rgba(126,154,107,.22), rgba(126,154,107,.06) 62%, transparent 76%);filter:blur(11px);z-index:0;animation:breathe 6.2s ease-in-out infinite}
+.circ-ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(126,154,107,.55);z-index:1;transition:box-shadow .6s ease;animation:ringbreathe 6.2s ease-in-out infinite}
+.circ-ring2{position:absolute;inset:-4.5%;border-radius:50%;border:1px solid rgba(126,154,107,.30);z-index:1;animation:ringbreathe 6.2s ease-in-out infinite;animation-delay:-3.1s}
+.circ-img{position:absolute;inset:6.5%;width:87%;height:87%;border-radius:50%;overflow:hidden;box-shadow:0 30px 72px -20px rgba(0,0,0,.5),0 0 0 10px rgba(255,255,255,.92);filter:saturate(1.08) contrast(1.05);cursor:zoom-in;z-index:2}
+.circ-photo{width:100%;height:100%;object-fit:cover;display:block;will-change:transform}
+@keyframes breathe{0%,100%{transform:scale(.92);opacity:.35}50%{transform:scale(1.18);opacity:.95}}
+@keyframes ringbreathe{0%,100%{transform:scale(1);opacity:.45}50%{transform:scale(1.05);opacity:.92}}
+@keyframes imgbreathe{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+@keyframes circZoom{from{transform:scale(1)}to{transform:scale(1.34)}}
+@media(min-width:761px){.circ-photo{animation:circZoom 11s ease-in-out infinite alternate}}
+.circ:hover .circ-ring{box-shadow:0 0 0 9px rgba(126,154,107,.12)}
+.j-line{perspective:620px;text-shadow:0 1px 1px rgba(30,36,33,.05)}
+.j-line .jl-char{display:inline-block}
+@media(prefers-reduced-motion:reduce){.circ-img{animation:none}}
+.fullfoot{position:relative;height:98vh;height:98dvh;min-height:760px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+.fullfoot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.06) contrast(1.04) brightness(.9)}
+.fullfoot::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.1),rgba(8,11,9,.6));z-index:1}
+/* INVISIBILI-style overlapping frosted glass circles */
+/* vesica piscis: equal circles, each centre on the other's perimeter (centre gap = radius) */
+.ff-circ{position:absolute;left:50%;width:340px;height:340px;margin-left:-170px;border-radius:50%;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(2px) saturate(110%);-webkit-backdrop-filter:blur(2px) saturate(110%);box-shadow:inset 0 1px 0 rgba(255,255,255,.18);pointer-events:none;animation:fffloat 18s ease-in-out infinite}
+.ff-c1{top:calc(50% - 255px);z-index:2}
+.ff-c2{top:calc(50% - 85px);z-index:3}
+.ff-c3{top:calc(50% + 85px);z-index:1;opacity:.4;backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px)}
+@keyframes fffloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(max-width:600px){.ff-circ{width:240px;height:240px;margin-left:-120px}.ff-c1{top:calc(50% - 180px)}.ff-c2{top:calc(50% - 60px)}.ff-c3{top:calc(50% + 60px)}}
+.fullfoot .ff-in{position:relative;z-index:4;text-align:center;padding:0 24px 64px;color:#fff}
+.fullfoot .ff-w{font-family:var(--serif);font-style:italic;font-size:clamp(34px,5vw,60px);margin-bottom:14px}
+.fullfoot .ff-cta{display:inline-flex;align-items:center;gap:12px;color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:40px;padding:15px 32px;font-size:13px;font-weight:700;letter-spacing:.06em;text-decoration:none;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.fullfoot .ff-meta{margin-top:22px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+@media(max-width:760px){.row,.circ-row{grid-template-columns:1fr;gap:30px;padding:46px 24px}.row.flip .txt{order:1}.row.flip .fig{order:2}.fig .frame{inset:12px -12px -12px 12px}.masthead{padding:60px 24px 10px}}
+@media(max-width:760px){
+  .circ-row{display:block;padding:10px 0 40px;min-height:0;overflow:visible;z-index:auto}
+  .circ{position:relative;left:0;top:auto;transform:none;width:min(84%,360px);aspect-ratio:1;margin:0 auto 16px;z-index:auto}
+  .circ-row .txt{width:auto;max-width:none;margin-left:0;padding:0 26px}
+}
+
+/* persistent clickable logo (back to top): frosted glass chip, adapts light/dark */
+.brand{position:fixed;top:20px;left:24px;z-index:900;width:54px;height:54px;display:flex;align-items:center;justify-content:center;cursor:pointer;border-radius:50%;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);
+  backdrop-filter:blur(11px) saturate(165%);backdrop-filter:blur(11px) saturate(165%) url(#lg);-webkit-backdrop-filter:blur(11px) saturate(165%);
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.6),0 8px 24px rgba(0,0,0,.22);transition:transform .3s ease,background .4s ease,border-color .4s ease,box-shadow .4s ease}
+.brand:hover{transform:scale(1.08)}
+.brand.on-light{background:rgba(126,154,107,.14);border-color:rgba(100,127,84,.42);box-shadow:inset 0 1px 1px rgba(255,255,255,.85),0 8px 22px rgba(40,50,40,.16)}
+.brand-svg{width:64%;height:64%;overflow:visible}
+.bt-track{stroke:rgba(255,255,255,.42);stroke-width:1.4;fill:none}
+.bt-prog{stroke:#fff;stroke-width:2.4;fill:none;stroke-dasharray:100;stroke-dashoffset:100;transform:rotate(-90deg);transform-origin:center;transition:stroke-dashoffset .12s linear}
+.bt-libra{stroke:#fff;stroke-width:2.4;fill:none;stroke-linecap:round}
+.bt-bar{stroke:#fff;stroke-width:2.4;stroke-linecap:round}
+.brand.on-light .bt-track{stroke:rgba(100,127,84,.3)}
+.brand.on-light .bt-prog,.brand.on-light .bt-libra,.brand.on-light .bt-bar{stroke:#5d7a4d}
+.topnav{position:fixed;top:0;right:0;bottom:0;z-index:1000;width:82px;display:flex;flex-direction:column;justify-content:center;gap:clamp(40px,6.5vh,72px);align-items:center;text-align:center;padding:40px 6px;
+  background:rgba(255,255,255,.20);
+  backdrop-filter:blur(20px) saturate(178%);backdrop-filter:blur(20px) saturate(178%) url(#lg);-webkit-backdrop-filter:blur(20px) saturate(178%);
+  border-left:1px solid rgba(255,255,255,.40);
+  box-shadow:inset 1px 0 0 rgba(255,255,255,.7),inset 0 1px 0 rgba(255,255,255,.5),-16px 0 44px rgba(0,0,0,.10);
+  transform:translateZ(0);-webkit-transform:translateZ(0);backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:background .4s ease,border-color .4s ease,box-shadow .4s ease}
+.topnav a{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;padding:10px 14px;transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.topnav a::before{content:"";position:absolute;top:36%;left:50%;width:92px;height:92px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(207,227,197,.5),rgba(207,227,197,0) 72%);opacity:0;transition:opacity .5s ease;pointer-events:none;z-index:-1}
+.topnav a:hover::before{opacity:1}
+.topnav a.active::before{opacity:1;animation:sunPulse 3.8s ease-in-out infinite}
+@keyframes sunPulse{0%,100%{opacity:.5;transform:translate(-50%,-50%) scale(.85)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}}
+.topnav.on-light a::before{background:radial-gradient(closest-side,rgba(126,154,107,.42),rgba(126,154,107,0) 72%)}
+.topnav .rn{font-family:var(--serif);font-style:italic;font-weight:500;font-size:16px;line-height:1;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5);transition:color .3s ease}
+.topnav .rl{font-size:8px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.82);text-shadow:0 1px 8px rgba(0,0,0,.5);transition:color .3s ease}
+.topnav a:hover .rn,.topnav a.active .rn{color:#cfe3c5}
+.topnav a:hover .rl,.topnav a.active .rl{color:#fff}
+.topnav.on-light a:hover .rn,.topnav.on-light a.active .rn{color:#2d4228}
+.topnav.on-light a:hover .rl,.topnav.on-light a.active .rl{color:#3d5638}
+.topnav.on-light{background:rgba(255,255,255,.58);border-left-color:rgba(126,154,107,.34);box-shadow:inset 1px 0 0 rgba(255,255,255,.95),inset 0 1px 0 rgba(255,255,255,.7),-16px 0 40px rgba(40,50,40,.08)}
+.topnav.on-light .rn{color:#3d5638;text-shadow:none}
+.topnav.on-light .rl{color:#5d7a4d;text-shadow:none}
+.topnav.on-light a:hover .rn{color:#2d4228}
+.topnav .tn-logo{width:36px;height:36px;padding:3px;color:#fff;opacity:.92;cursor:pointer;filter:drop-shadow(0 1px 6px rgba(0,0,0,.4));transition:color .3s ease,opacity .25s ease,transform .25s cubic-bezier(.2,.8,.2,1)}
+.topnav .tn-logo svg{width:100%;height:100%;display:block}
+.topnav .tn-logo:hover{opacity:1;transform:scale(1.14)}
+.topnav .tn-logo::before{content:"";position:absolute;top:50%;left:50%;width:64px;height:64px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(207,227,197,.5),rgba(207,227,197,0) 72%);opacity:0;transition:opacity .45s ease;pointer-events:none;z-index:-1}
+.topnav .tn-logo:hover::before{opacity:1}
+.topnav.on-light .tn-logo{color:#3d5638;filter:none;opacity:.9}
+.topnav.on-light .tn-logo::before{background:radial-gradient(closest-side,rgba(126,154,107,.42),rgba(126,154,107,0) 72%)}
+@media(max-width:760px){.topnav{display:none}}
+@media(max-width:760px){.brand{display:none}}
+
+/* mobile burger menu */
+.mnav-btn{display:none}
+.mmenu{display:none}
+@media(max-width:760px){
+  .mnav-btn{display:flex;position:fixed;top:16px;right:16px;z-index:1100;width:48px;height:48px;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0;border-radius:50%;cursor:pointer;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);
+    backdrop-filter:blur(12px) saturate(165%);backdrop-filter:blur(12px) saturate(165%) url(#lg);-webkit-backdrop-filter:blur(12px) saturate(165%);
+    box-shadow:inset 0 1px 1px rgba(255,255,255,.6),0 8px 24px rgba(0,0,0,.22);transition:background .4s ease,border-color .4s ease}
+  .mnav-btn span{display:block;width:19px;height:2px;background:#fff;border-radius:2px;transition:transform .35s ease,opacity .3s ease,background .4s ease}
+  .mnav-btn.on-light{background:rgba(126,154,107,.16);border-color:rgba(100,127,84,.42)}
+  .mnav-btn.on-light span{background:#3d5638}
+  .mmenu{position:fixed;inset:0;z-index:1200;flex-direction:column;align-items:center;justify-content:center;
+    background:rgba(24,30,24,.5);backdrop-filter:blur(32px) saturate(175%);backdrop-filter:blur(32px) saturate(175%) url(#lg);-webkit-backdrop-filter:blur(32px) saturate(175%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.14);opacity:0;pointer-events:none;transition:opacity .4s ease}
+  .mmenu.open{display:flex;opacity:1;pointer-events:auto}
+  .mmenu-close{position:absolute;top:20px;right:22px;font-size:20px;color:rgba(255,255,255,.9);background:none;border:none;cursor:pointer;padding:10px}
+  .mmenu-links{display:flex;flex-direction:column;align-items:flex-start;gap:42px}
+  .mmenu-links a{display:flex;align-items:baseline;gap:14px;text-decoration:none;color:#fff;font-family:var(--serif);font-size:30px;line-height:1}
+  .mmenu-links a .rn{font-style:italic;font-size:18px;color:#cfe3c5;font-weight:500;min-width:34px;text-align:right}
+  .mmenu-brand{position:absolute;top:8.5vh;left:50%;transform:translateX(-50%);width:38px;height:38px;color:rgba(255,255,255,.85)}
+  .mmenu-brand svg{width:100%;height:100%;display:block}
+  .mmenu-foot{position:absolute;left:0;right:0;bottom:7vh;text-align:center;font-family:var(--sans);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.55);line-height:2.1}
+  .mmenu-links a{opacity:0;transform:translateY(14px)}
+  .mmenu.open .mmenu-links a{animation:mmIn .55s cubic-bezier(.2,.8,.2,1) forwards}
+  .mmenu.open .mmenu-links a:nth-child(1){animation-delay:.10s}
+  .mmenu.open .mmenu-links a:nth-child(2){animation-delay:.17s}
+  .mmenu.open .mmenu-links a:nth-child(3){animation-delay:.24s}
+  .mmenu.open .mmenu-links a:nth-child(4){animation-delay:.31s}
+  @keyframes mmIn{to{opacity:1;transform:none}}
+}
+
+/* category gallery carousel */
+.gallery{padding:84px 0 92px;overflow:hidden}
+.gallery .ghead{max-width:1200px;margin:0 auto 6px;padding:0 40px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.gallery .ghead .h2{margin-bottom:0}
+.gal-arrows{display:flex;gap:10px;flex-shrink:0}
+.gal-arrows button{width:50px;height:50px;border-radius:50%;border:1.5px solid rgba(126,154,107,.5);color:#4f6a42;font-family:var(--serif);font-size:20px;font-weight:500;cursor:pointer;
+  background:rgba(255,255,255,.32);backdrop-filter:blur(14px) saturate(175%);backdrop-filter:blur(14px) saturate(175%) url(#lg);-webkit-backdrop-filter:blur(14px) saturate(175%);
+  box-shadow:0 10px 26px rgba(40,50,40,.16),inset 0 1px 1px rgba(255,255,255,.85);transition:background .2s,box-shadow .2s}
+.gal-arrows button:hover{background:rgba(255,255,255,.55);box-shadow:0 14px 32px rgba(40,50,40,.22),inset 0 1px 1px rgba(255,255,255,.95)}
+.gal-arrows button:focus{outline:none}
+.gal-arrows button:focus-visible{outline:2px solid #7E9A6B;outline-offset:3px}
+.gal-track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px max(40px,calc(50vw - 600px)) 12px;scroll-padding-left:max(40px,calc(50vw - 600px));-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.gal-track::-webkit-scrollbar{display:none}
+.gal-card{flex:0 0 min(560px,82vw);aspect-ratio:4/3;scroll-snap-align:start;position:relative;overflow:hidden;border-radius:10px;box-shadow:0 26px 50px -20px rgba(0,0,0,.4);cursor:zoom-in}
+.gal-card img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.gal-card:hover img{transform:scale(1.05)}
+.gal-card::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,rgba(0,0,0,.5));pointer-events:none}
+.gal-card .cap{position:absolute;left:22px;bottom:20px;z-index:2;color:#fff;font-family:var(--serif);font-style:italic;font-size:19px;text-shadow:0 1px 12px rgba(0,0,0,.6)}
+
+/* square framed image over a full-bleed background that bleeds behind it */
+.bleed{position:relative;margin-top:30px;overflow:hidden}
+.bleed-inner{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:88px 40px 56px}
+.bleed-inner .txt{max-width:540px}
+.bleed-bg{position:relative;width:100%;height:min(56vh,480px);z-index:0}
+.bleed-bg img{filter:saturate(1.06) contrast(1.05)}
+.bleed-bg{border-radius:16px;overflow:hidden}
+.bleed-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(8,11,9,.04),rgba(8,11,9,.16));z-index:1;pointer-events:none;border-radius:16px}
+.bleed .sq{position:absolute;z-index:3;right:max(40px,calc(50vw - 600px));top:50%;transform:translateY(-50%);width:min(500px,42vw);aspect-ratio:1}
+@media(max-width:760px){.bleed .sq{position:relative;right:auto;top:auto;transform:none;width:92%;margin:0 auto;display:block}.bleed-bg{height:40vh}}
+.bleed .sq{position:relative;justify-self:end;width:min(520px,94%);aspect-ratio:1;margin-top:40px}
+.bleed .sq .img{position:relative;width:100%;height:100%;overflow:hidden;cursor:zoom-in;box-shadow:0 34px 72px -22px rgba(0,0,0,.55)}
+.bleed .sq .img img{width:100%;height:100%;object-fit:cover;filter:saturate(1.08) contrast(1.05)}
+.bleed .sq .frame{position:absolute;inset:-24px -24px 24px 24px;border:1px solid rgba(255,255,255,.6);z-index:3;pointer-events:none}
+.bleed .sq .tagbox{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:4;border:1px solid rgba(255,255,255,.9);color:#fff;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:9px 17px;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.bleed .sq .gps{position:absolute;top:14px;right:14px;z-index:4;font-size:11px;letter-spacing:.12em;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+@media(max-width:760px){.bleed-inner{grid-template-columns:1fr;gap:24px;padding:56px 24px 70px}.bleed-bg{height:48%}.bleed .sq{justify-self:stretch;width:100%;margin-top:10px}}
+
+/* micro-interactions + parallax setup (images oversized so they can drift) */
+.fig .img img,.bleed .sq .img img,.feature img,.twoup .cell img,.bleed-bg img{position:absolute;top:-9%;left:0;width:100%;height:118%;object-fit:cover;will-change:transform}
+.split-line{overflow:hidden}.split-word{display:inline-block}
+.readmore::after{content:'→';display:inline-block;margin-left:8px;transition:transform .25s ease}
+.readmore:hover::after{transform:translateX(6px)}
+.readmore:hover{color:#4f6a42;border-color:#4f6a42}
+.nav-links a{position:relative;transition:opacity .2s ease}.nav-links a:hover{opacity:.9}
+.nav-links a::after{content:'';position:absolute;left:0;right:0;bottom:-6px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.16,1,.3,1)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.fullfoot img{animation:kenburns 26s ease-in-out infinite alternate}
+@keyframes kenburns{0%{transform:scale(1.04)}100%{transform:scale(1.13) translate(1.2%,-1.2%)}}
+.ff-cta,.cta{transition:transform .25s ease,background .25s ease,box-shadow .25s ease}
+/* premium sheen sweep across the Reserve buttons on hover */
+.cta,.ff-cta{position:relative;overflow:hidden}
+.cta::after,.ff-cta::after{content:'';position:absolute;top:0;left:-140%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-18deg);transition:left .65s cubic-bezier(.2,.8,.2,1);pointer-events:none;z-index:1}
+.cta:hover::after,.ff-cta:hover::after{left:155%}
+.cta .ring,.ff-cta .ring{position:relative;z-index:2}
+
+/* ===== Lightbox (artlist / studio style, glass buttons) ===== */
+.lb{display:none;position:fixed;inset:0;background:rgba(8,8,9,.985);z-index:2000;align-items:center;justify-content:center;padding:0.8vh 1vw}
+.lb.open{display:flex}
+.lb-inner{position:relative;width:100%;height:100%}
+.lb-media{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0.5vh 0.5vw}
+.lb-media img{max-width:100%;max-height:99vh;width:auto;height:auto;object-fit:contain;border-radius:4px;box-shadow:0 40px 130px rgba(0,0,0,.7);filter:saturate(1.09) contrast(1.05) brightness(1.02)}
+.lb-info{position:absolute;left:0;right:0;bottom:0;z-index:2016;text-align:center;padding:64px 7vw 26px;background:linear-gradient(to top,rgba(0,0,0,.78),rgba(0,0,0,.28) 58%,transparent);pointer-events:none}
+.lb-info .lb-readmore,.lb-info .lb-more{pointer-events:auto}
+.lb-more{overflow:hidden;max-height:0;opacity:0;transition:max-height .5s ease,opacity .4s ease}
+.lb-more.open{max-height:340px;opacity:1;margin-top:10px}
+.lb-more p{font-family:var(--serif);font-size:16px;line-height:1.6;color:rgba(255,255,255,.66);margin:0 0 10px}
+.lb-readmore{margin-top:12px;font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.86);background:none;border:none;border-bottom:1px solid rgba(255,255,255,.5);padding:0 0 3px;cursor:pointer}
+.lb-readmore:hover{color:#fff}
+.lb-cat{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:10px}
+.lb-title{font-family:var(--serif);font-style:italic;font-size:27px;color:#fff;line-height:1.2;margin-bottom:7px}
+.lb-desc{font-family:var(--serif);font-size:17px;color:rgba(255,255,255,.64);line-height:1.5}
+.lb-desc:empty{display:none}
+.lb-close{position:fixed;top:24px;right:24px;z-index:2010;width:48px;height:48px;display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:17px;color:#fff;border-radius:50%;cursor:pointer;overflow:hidden;background:rgba(255,255,255,.15);backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%) url(#lg);-webkit-backdrop-filter:blur(14px) saturate(160%);border:1px solid rgba(255,255,255,.5);box-shadow:inset 0 1px 1px rgba(255,255,255,.6),0 8px 24px rgba(0,0,0,.35);transition:background .2s,transform .18s}
+.lb-close:hover{background:rgba(255,255,255,.26)}
+.lb-nav{position:fixed;top:50%;transform:translateY(-50%);z-index:2010;width:60px;height:60px;border-radius:50%;font-size:26px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#fff;overflow:hidden;background:rgba(255,255,255,.15);backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%) url(#lg);-webkit-backdrop-filter:blur(14px) saturate(160%);border:1px solid rgba(255,255,255,.5);box-shadow:inset 0 1px 1px rgba(255,255,255,.6),0 8px 24px rgba(0,0,0,.35);transition:background .2s}
+.lb-nav:hover{background:rgba(255,255,255,.26)}
+.lb-close::after,.lb-nav::after{content:'';position:absolute;top:0;left:-140%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-18deg);transition:left .6s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.lb-close:hover::after,.lb-nav:hover::after{left:160%}
+.lb-prev{left:3vw}.lb-next{right:3vw}
+.lb-counter{position:fixed;bottom:24px;left:28px;z-index:2010;font-family:var(--sans);font-size:12px;letter-spacing:.2em;color:rgba(255,255,255,.55)}
+@media(max-width:760px){
+  .lb-nav{width:44px;height:44px;font-size:20px;background:rgba(255,255,255,.15)}
+  .lb-prev{left:8px}.lb-next{right:8px}
+  .lb-close{top:14px;right:14px;width:42px;height:42px;font-size:16px;background:rgba(255,255,255,.15)}
+  .lb-info{padding:44px 20px 20px}
+  .lb-counter{bottom:16px;left:16px;font-size:11px}
+}
+
+/* ============ MOBILE OPTIMISATION (consolidated, cascades last) ============ */
+@media(max-width:760px){
+  /* hero: keep the card breathing, scale the ghost word to the viewport */
+  .hero{padding:0}
+  .card{height:88vh;height:88dvh;border-radius:16px}
+  .ui{padding:20px}
+  .ghost{top:32%;padding:0 6%}
+  .ghost .letter{font-size:clamp(30px,11.5vw,64px)}
+  .center{bottom:15%;gap:16px;padding:0 22px}
+  .headline{font-size:clamp(22px,6vw,34px)}
+  .kicker{font-size:10px;letter-spacing:.26em}
+  .cta{padding:13px 24px;font-size:12px}
+  .scrollhint{display:none}
+
+  /* generous-but-tighter section rhythm */
+  .site-body .section{padding:54px 0}
+  .col{padding:0 24px}
+  .row{padding:42px 24px;gap:28px}
+  .masthead{padding:58px 24px 6px}
+  .masthead .mh-l h1{font-size:clamp(24px,7vw,34px)}
+
+  /* lake circle: peek ~74% from the left, text full width below */
+  .circ-row{display:block;padding:10px 0 40px;min-height:0;overflow:visible;z-index:auto}
+  .circ{position:relative;left:0;top:auto;transform:none;width:min(84%,360px);aspect-ratio:1;margin:0 auto 16px;z-index:auto}
+  .circ-row .txt{width:auto;max-width:none;margin-left:0;padding:0 26px}
+
+  /* journey: numerals stay big, stacked above the text */
+  .j-day{flex-direction:column;gap:10px;padding:22px 0}
+  .j-num{min-width:0}
+  .j-num span{font-size:clamp(30px,11vw,44px)}
+  .j-line{font-size:15.5px}
+
+  /* galleries: heading and arrows stack, edges hug the screen */
+  .gallery{padding:50px 0 58px}
+  .gallery .ghead{flex-direction:column;align-items:flex-start;gap:14px;padding:0 24px}
+  .gal-arrows{display:none}
+  .gal-track{padding:22px 24px 10px;scroll-padding-left:24px;gap:14px}
+  .gal-card{flex:0 0 86vw}
+  .gal-card .cap{font-size:17px;left:18px;bottom:16px}
+
+  /* price block stacks, number stays legible */
+  .pricecard{flex-direction:column;align-items:flex-start;padding:28px 24px;gap:18px}
+  .pricecard .big{font-size:44px}
+  .pricecard .cta{width:100%;justify-content:center}
+
+  /* bleed + footer trimmed for small screens */
+  .bleed-inner{padding:50px 24px 40px}
+  .bleed-inner .txt{max-width:none}
+  .bleed-bg{height:42vh}
+  .fullfoot{height:auto;min-height:600px;padding:0}
+  .lede{font-size:20px}
+  .h2{font-size:clamp(28px,7.4vw,40px)}
+}
+@media(max-width:380px){
+  .ghost .letter{font-size:11vw}
+  .pricecard .big{font-size:38px}
+}
+/* application / screening form */
+#apply .lede{max-width:60ch}
+.safety{background:#FBF6F1;border:1px solid #E6D3C4;border-radius:14px;padding:26px 30px;margin:26px 0 34px;max-width:760px}
+.safety p{color:#5a4a40;margin-bottom:12px}
+.safety .fine{font-size:13px;color:#8a7a6e;font-style:italic;font-family:var(--serif);margin-bottom:0}
+.excl{margin:6px 0 16px;padding-left:0;list-style:none}
+.excl li{position:relative;padding:6px 0 6px 26px;color:#7a4a38;font-size:15px;border-bottom:1px solid #efe0d5}
+.excl li::before{content:'\2715';position:absolute;left:0;color:#b0563d;font-weight:700}
+.applyform{max-width:760px;margin-top:8px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;margin-bottom:16px}
+.applyform label{display:flex;flex-direction:column;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#647F54;gap:7px}
+.applyform label.full{margin-bottom:16px}
+.applyform input,.applyform textarea{font-family:var(--sans);font-size:15px;font-weight:400;letter-spacing:normal;text-transform:none;color:#1E2421;background:#fff;border:1px solid #D6D3CD;border-radius:9px;padding:12px 14px;width:100%}
+.applyform textarea{min-height:96px;resize:vertical;line-height:1.55}
+.applynote{font-size:13.5px;color:#6a6f68;margin-top:16px;font-family:var(--serif);font-style:italic}
+.applynote a{color:#647F54}
+.applyform input:focus,.applyform textarea:focus{outline:none;border-color:#7E9A6B;box-shadow:0 0 0 3px rgba(126,154,107,.15)}
+.applyform label.check{flex-direction:row;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:normal;font-weight:400;font-size:14px;color:#4A504B;margin:6px 0 22px;max-width:640px}
+.applyform label.check input{width:auto;margin-top:2px}
+.apply-btn{border:none;cursor:pointer;background:linear-gradient(rgba(126,154,107,.95),rgba(100,127,84,.95));color:#fff}
+@media(max-width:640px){.fgrid{grid-template-columns:1fr}}
+
+/* ===== full-bleed cinematic chapter break (hero-style ken-burns) ===== */
+.cinbreak{position:relative;max-width:1500px;width:calc(100% - 96px);margin:64px auto;overflow:hidden;border-radius:20px;display:block;box-shadow:0 44px 100px -34px rgba(0,0,0,.55)}
+.cinbreak .cb-img{position:relative;left:0;top:0;height:min(66vh,660px);width:100%;overflow:hidden}
+.cinbreak .cb-img img{width:100%;height:100%;object-fit:cover;transform-origin:56% 52%;animation:cinKen 24s ease-in-out infinite alternate;filter:saturate(1.06) contrast(1.05)}
+@keyframes cinKen{0%{transform:scale(1.04)}100%{transform:scale(1.12)}}
+.cinbreak .cb-frame{display:none}
+.cinbreak::after{display:none}
+.cinbreak .cb-in{position:relative;z-index:2;width:100%;max-width:none;margin:0;padding:40px 52px 44px;color:#fff;
+  background:linear-gradient(158deg,#7E9A6B,#647F54);border:none;border-radius:0;box-shadow:none}
+.cinbreak .cb-title em{color:#EFE7DA}
+.cinbreak .cb-eyebrow{font-size:11px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.82);margin-bottom:15px}
+.cinbreak .cb-title{font-family:var(--serif);font-weight:500;font-size:clamp(31px,4.7vw,60px);line-height:1.04;letter-spacing:0;margin-bottom:14px;text-shadow:0 2px 26px rgba(0,0,0,.45)}
+.cinbreak .cb-title em{font-style:italic}
+.cinbreak .cb-lead{font-family:var(--serif);font-size:clamp(17px,1.8vw,21px);line-height:1.5;max-width:58ch;color:rgba(255,255,255,.94);text-shadow:0 1px 16px rgba(0,0,0,.45);margin:0}
+.cinbreak .cb-readmore{display:inline-block;margin-top:18px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#fff;border:none;border-bottom:1px solid rgba(255,255,255,.7);padding:0 0 3px;cursor:pointer;background:none}
+.cinbreak .cb-readmore::after{content:'→';margin-left:8px;display:inline-block;transition:transform .25s ease}
+.cinbreak .cb-readmore:hover::after{transform:translateX(6px)}
+.cinbreak .cb-more{overflow:hidden;max-height:0;opacity:0;transition:max-height .6s ease,opacity .45s ease}
+.cinbreak .cb-more.open{max-height:520px;opacity:1;margin-top:16px}
+.cinbreak .cb-more p{max-width:66ch;color:rgba(255,255,255,.9);font-size:16px;line-height:1.62;margin:0 0 12px;text-shadow:0 1px 14px rgba(0,0,0,.4)}
+@media(prefers-reduced-motion:reduce){.cinbreak .cb-img img{animation:none}}
+@media(max-width:760px){
+  .cinbreak{display:block;width:calc(100% - 32px);margin:36px auto;height:auto;min-height:0;border-radius:16px;border:none;box-shadow:0 24px 60px -30px rgba(0,0,0,.5)}
+  .cinbreak .cb-img{position:relative;left:0;right:0;top:0;height:auto;aspect-ratio:4/3;width:100%}
+  .cinbreak .cb-img img{position:relative;width:100%;height:100%;object-fit:cover;transform:none;animation:none}
+  .cinbreak::after{display:none}
+  .cinbreak .cb-frame{display:none}
+  .cinbreak .cb-in{position:relative;margin:0;max-width:none;width:100%;border-radius:0;color:#fff;padding:28px 22px 30px;
+    background:linear-gradient(158deg,#7E9A6B,#647F54);backdrop-filter:none;-webkit-backdrop-filter:none;border:none;box-shadow:none}
+  .cinbreak .cb-lead{color:rgba(255,255,255,.94)}
+  .cinbreak .cb-title em{color:#EFE7DA}
+  .cinbreak .cb-eyebrow{color:rgba(255,255,255,.82)}
+  .cinbreak .cb-more.open{max-height:900px}
+}
+
+/* ===== carousel progress marker (fills as you move through the slides) ===== */
+.gal-prog{max-width:1200px;margin:20px auto 0;padding:0 40px}
+.gal-prog .tk{height:3px;background:#E7E4DE;border-radius:3px;overflow:hidden}
+.gal-prog .fl{height:100%;background:linear-gradient(90deg,#7E9A6B,#647F54);border-radius:3px;transition:margin-left .18s ease,width .18s ease}
+@media(max-width:760px){.gal-prog{padding:0 24px;margin-top:16px}}
+/* footer ledger */
+.site-ledger{background:#fff;color:var(--ink);margin:0 clamp(20px,6vw,80px);padding:34px 0 46px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border-top:1px solid rgba(180,152,94,.45)}
+.slr{padding:4px 26px 0}
+.slr+.slr{border-left:1px solid rgba(180,152,94,.25)}
+.slr:first-child{padding-left:0}
+@media(max-width:760px){.slr{border-left:none!important;padding:16px 0 0;border-top:1px solid rgba(180,152,94,.25)}.slr:first-child{border-top:none}.site-ledger{padding-bottom:36px}}
+.slr b{display:block;font-family:var(--sans);font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#56694A;margin-bottom:6px}
+.slr span{font-size:13px;line-height:1.55;color:rgba(30,36,33,.72)}
+/* email chooser sheet */
+.mailsheet{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;background:rgba(20,26,20,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.mailsheet[hidden]{display:none}
+.ms-card{position:relative;width:min(420px,calc(100vw - 40px));background:#fff;border-radius:18px;padding:26px 26px 12px;box-shadow:0 30px 80px rgba(20,26,20,.35)}
+.ms-title{font-family:var(--sans);font-weight:500;font-size:14px;letter-spacing:.02em;color:var(--green-deep);padding-bottom:8px;border-bottom:1px solid rgba(30,36,33,.08);word-break:break-all}
+.ms-row{display:flex;justify-content:space-between;align-items:baseline;width:100%;padding:16px 4px;cursor:pointer;text-decoration:none;color:var(--ink);background:none;border:0;border-bottom:1px solid rgba(30,36,33,.06);font-family:var(--sans);font-size:15px}
+.ms-row:last-child{border-bottom:0}
+.ms-row .s{font-size:12px;color:rgba(30,36,33,.45)}
+.ms-row:hover{color:var(--green-deep)}
+.ms-x{position:absolute;top:12px;right:14px;background:none;border:0;font-size:16px;cursor:pointer;color:rgba(30,36,33,.5)}
+/* apply success */
+.applysuccess{text-align:center;padding:40px 20px}
+.applysuccess .as-circle{width:64px;height:64px;margin:0 auto 18px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--green);color:#fff;font-size:26px}
+.applysuccess h3{font-family:var(--serif);font-weight:300;font-size:clamp(24px,3.4vw,34px);color:var(--ink);margin-bottom:12px}
+.applysuccess p{color:rgba(30,36,33,.75);max-width:52ch;margin:0 auto 10px;line-height:1.6}
+.applysuccess a{color:var(--green-deep)}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <filter id="lg" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.009 0.009" numOctaves="2" seed="7" result="n"/>
+    <feGaussianBlur in="n" stdDeviation="1.6" result="nb"/>
+    <feDisplacementMap in="SourceGraphic" in2="nb" scale="40" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<a href="#top" class="brand" id="brand" aria-label="Recalibrate, back to top">
+  <svg viewBox="0 0 44 44" class="brand-svg">
+    <circle class="bt-track" cx="22" cy="22" r="20"/>
+    <circle class="bt-prog" id="btProg" cx="22" cy="22" r="20" pathLength="100"/>
+    <path class="bt-libra" d="M13 23 H18.4 A3.7 3.7 0 0 1 25.6 23 H31"/>
+    <line class="bt-bar" x1="12.5" y1="28.5" x2="31.5" y2="28.5"/>
+  </svg>
+</a>
+
+<nav class="topnav" id="topnav">
+  <a href="#top" class="tn-logo" id="tnLogo" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 44 44"><path d="M13 23 H18.4 A3.7 3.7 0 0 1 25.6 23 H31" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><line x1="12.5" y1="28.5" x2="31.5" y2="28.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+  </a>
+  <a href="#place"><span class="rn">I</span><span class="rl">The Place</span></a>
+  <a href="#journey"><span class="rn">II</span><span class="rl">The Journey</span></a>
+  <a href="#guides"><span class="rn">III</span><span class="rl">Who Guides</span></a>
+  <a href="#reserve"><span class="rn">IV</span><span class="rl">Reserve</span></a>
+</nav>
+
+<button class="mnav-btn" id="mnavBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <button class="mmenu-close" id="mmenuClose" aria-label="Close menu">&#10005;</button>
+  <div class="mmenu-brand" aria-hidden="true">
+    <svg viewBox="0 0 44 44"><path d="M13 23 H18.4 A3.7 3.7 0 0 1 25.6 23 H31" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><line x1="12.5" y1="28.5" x2="31.5" y2="28.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+  </div>
+  <nav class="mmenu-links">
+    <a href="#place"><span class="rn">I</span> The Place</a>
+    <a href="#journey"><span class="rn">II</span> The Journey</a>
+    <a href="#guides"><span class="rn">III</span> Who Guides</a>
+    <a href="#reserve"><span class="rn">IV</span> Reserve</a>
+  </nav>
+  <div class="mmenu-foot">Pedralva · Aljezur · Algarve<br>12 to 19 October 2026</div>
+</div>
+
+<div class="hero" id="hero">
+  <div class="card">
+    <div class="scene-bg"></div>
+    <div class="hero-scrim"></div>
+    <div class="ghost" id="ghost" aria-label="Recalibrate"></div>
+    <div class="scene-shade"></div>
+    <div class="scene-vignette"></div>
+
+    <div class="ui">
+      <div class="nav" aria-hidden="true"></div>
+      <div class="footer">
+        <div class="dates">12 to 19 Oct 2026 · 8 guests · Algarve</div>
+        <div class="social"></div>
+      </div>
+    </div>
+
+    <div class="center" id="center">
+      <div class="kicker">An 8-day San Pedro retreat</div>
+      <div class="headline">Come back to yourself.</div>
+      <a href="#apply" class="cta"><span class="ring">→</span> Reserve a place</a>
+    </div>
+    <div class="scrollhint">Scroll</div>
+  </div>
+</div>
+
+
+<div class="site-body" role="main">
+
+  <div class="masthead">
+    <div class="mh-l">
+      <h1>Recalibrate<br>in the Algarve</h1>
+      <div class="sub">A week held by the sacred cactus medicine of the Andes,<br>on a private 80-hectare estate above the wild Atlantic.</div>
+    </div>
+    <div class="mnav"><span class="pill">Aljezur · Algarve</span><span>Oct 2026</span></div>
+  </div>
+
+  <div class="row" id="place">
+    <div class="txt">
+      <div class="coord">01 · The place</div>
+      <h2 class="h2">One of the Algarve's most <em>extraordinary</em> hidden estates</h2>
+      <p>Hidden in a secluded valley near Pedralva, an hour from Faro, lie 80 private hectares of cork oak, wildflower and birdsong, with a natural pool at its heart. For seven nights it belongs to no one but us.</p>
+      <a class="readmore" href="#">Read more</a>
+      <div class="more-text"><p>Beyond the valley floor, cork oaks give way to umbrella pines and wild rosemary, and paths wander down to the water's edge. Wildlife passes through at dusk, and after dark the sky is unpolluted and full of stars. No passing cars, no neighbours, only the land and the few people you share it with.</p></div>
+    </div>
+    <div class="fig">
+      <div class="img"><img src="images/DSCF2728.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDkbfxHLEQsyLJn04P9atNr90fmWONV7Dkn+YrmY7VkbOMjcR1yeP1qcGFgBzjOMZ6+tYvFVbWUivYR6o0LrWL6UEFgo/2MD9azvt93/wA9G/76pzqAxCjdzgZ703yZf7v61k683q2aKnFbI//Z) center/cover no-repeat;"><div class="tagbox">The Valley</div></div>
+      <div class="vlabel">Algarve, Portugal</div>
+      <div class="frame"></div>
+    </div>
+  </div>
+
+  <div class="circ-row">
+    <div class="circ">
+      <div class="circ-halo"></div>
+      <div class="circ-ring"></div>
+      <div class="circ-ring2"></div>
+      <div class="circ-img"><img class="circ-photo" src="images/DSCF2299-HDR.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDmIPEHh4KA6yj/AICP8a6O2ufDdzGJFu41z2c7SPqDXjCBcgyNge1XbiWxRAlorlh1djwfoMf1rs+s1LfEZeyjfY9hZ/DSna17D+Bz/Km7vDP/AD+w/nXiJkY9TTN1R9ZqfzFezh2P/9k=) center/cover no-repeat;"></div>
+    </div>
+    <div class="circ-wrap">
+    <div class="txt">
+      <div class="coord">02 · The water</div>
+      <h2 class="h2">A natural <em>pool</em> at the heart of the estate</h2>
+      <p>Cradled in the valley, a natural pool in the tradition Portugal does so well: living water, kept at its best the natural way, ringed by a wooden deck with secluded sunbeds.</p>
+      <p>The element of water is a quiet presence through the week, calm, grounding, always near. Warm enough to swim from late spring through autumn, it is the soul of the estate, the quiet centre people return to between sessions, simply to rest.</p>
+    </div>
+    </div>
+  </div>
+
+  <section class="cinbreak" aria-label="The stone amphitheatre">
+    <div class="cb-img"><img src="images/amphitheatre_sunset.jpg" alt="The stone amphitheatre at dusk" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QCARXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAIdpAAQAAAABAAAATgAAAAAAAABIAAAAAQAAAEgAAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAAABigAwAEAAAAAQAAABAAAAAA/8AAEQgAEAAYAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMACQkJCQkJEAkJEBYQEBAWHhYWFhYeJh4eHh4eJi4mJiYmJiYuLi4uLi4uLjc3Nzc3N0BAQEBASEhISEhISEhISP/bAEMBCwwMEhESHxERH0szKjNLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS//dAAQAAv/aAAwDAQACEQMRAD8A6KPxfDcQZ8rLEdiMVKdUsZssoPTIz1zjpivNLdIokVUBOBjrVtJljbcNwOMda5FGa2Z2e690dNqeteRbM0MW1tvDMQBn2B5Ncj/wkuof3k/Skvtl5CUdiCeh7g1g/wBkn/nufy/+vVr2j3kZuML6I//Z) center/cover no-repeat;"></div>
+    <div class="cb-frame"></div>
+    <div class="cb-in">
+      <div class="cb-eyebrow">The gathering circle</div>
+      <h2 class="cb-title">The stone <em>amphitheatre</em></h2>
+      <p class="cb-lead">Open to the sky and acoustically alive, a circular theatre of hand-laid stone at the soul of the estate. This is where the group gathers: to open the week, to share, to sing. Ceremony itself is held out in open nature.</p>
+      <button class="cb-readmore" type="button">See more</button>
+      <div class="cb-more">
+        <p>Hand-laid stone, set into the hillside in the oldest shape there is: the circle. There is something archetypal about it, a form built for gathering since long before us, and it gives the estate its character. The stones hold the day's warmth into the evening, and a whisper carries clean across the ring.</p>
+        <p>Through the week it becomes the gravitational centre of the retreat: the opening circle at dusk, sound baths and sharing circles, and the closing that sends everyone home. Ceremony itself is held out on the land, in open nature.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="journey">
+    <div class="col">
+      <div class="eyebrow">The journey</div>
+      <h2 class="h2">The shape of the week, <em>designed by Andean-trained facilitators</em></h2>
+      <div class="journey">
+        <div class="j-day"><div class="j-num"><i>Day</i><span>I</span></div><div class="j-txt"><span class="j-line"><strong>Arrival and opening circle.</strong> Settle into the land and your tent, then a gentle Yin yoga to soften and land. As evening falls, the opening circle, where intentions and prayers are set and the group becomes a group, followed by a nourishing welcome dinner.</span></div></div>
+        <div class="j-day"><div class="j-num"><i>Day</i><span>II</span></div><div class="j-txt"><span class="j-line"><strong>First San Pedro ceremony.</strong> A full day walking with the medicine in the four-altar design, one offering for each of the elements, held from morning through the long unhurried hours. We close by the fire with a rapé circle and quiet integration, then a grounding dinner and deep rest.</span></div></div>
+        <div class="j-day"><div class="j-num"><i>Day</i><span>III</span></div><div class="j-txt"><span class="j-line"><strong>Integration, earth and water.</strong> A slower day to let the medicine settle: silence and meditation, private bodywork, flower and plant baths in the veranda tubs, and shared time at the lake. Gentle restorative yoga in the late afternoon.</span></div></div>
+        <div class="j-day"><div class="j-num"><i>Day</i><span>IV</span></div><div class="j-txt"><span class="j-line"><strong>Second San Pedro ceremony.</strong> With trust established, the day tends to go deeper. We ground again by the fire with a rapé circle, then share dinner and rest.</span></div></div>
+        <div class="j-day"><div class="j-num"><i>Day</i><span>V</span></div><div class="j-txt"><span class="j-line"><strong>Integration by the ocean.</strong> An unhurried day at the Atlantic, with optional morning yoga and quiet time to let things weave together. The evening closes with a sound healing.</span></div></div>
+        <div class="j-day"><div class="j-num"><i>Day</i><span>VI</span></div><div class="j-txt"><span class="j-line"><strong>Third San Pedro ceremony.</strong> Met now with greater clarity, renewed strength and equal softness, often the most subtle and integrative of the three.</span></div></div>
+        <div class="j-day"><div class="j-num"><i>Day</i><span>VII</span></div><div class="j-txt"><span class="j-line"><strong>Sweatlodge and closing.</strong> Morning yoga and a shared brunch, then we light the fire together and enter the sweatlodge: fire, stones and water, cleansing body, mind and spirit. We close with a cacao circle, the integration and farewell, and a final shared dinner.</span></div></div>
+        <div class="j-day"><div class="j-num"><i>Day</i><span>VIII</span></div><div class="j-txt"><span class="j-line"><strong>Departure.</strong> We send you off gently, with the six-week integration ahead to carry the work further.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="bleed">
+    <div class="bleed-inner">
+      <div class="txt">
+        <div class="coord">03 · The land</div>
+        <h2 class="h2">Eighty private hectares of <em>cork oak and wildflower</em></h2>
+        <p>Hills, birdsong, secluded sunbeds and estate bicycles. The wild Atlantic to the west, the calm Algarve interior to the east.</p>
+        <a class="readmore" href="#">Read more</a>
+        <div class="more-text"><p>Eighty hectares means room to disappear. Estate bicycles reach the far ridges, hammocks hang in shaded groves, and there is always a corner to be alone in. The Atlantic is a short drive west for the ocean day; the calm interior holds everything else, olive terraces, birdsong, and the slow rhythm the week is built around.</p></div>
+      </div>
+    </div>
+    <div class="bleed-bg"><img src="images/DSCF3173.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDkF1qdVBwpBOMgUq69IVy20c46Cqdvp/JZ5VVD29z/AEqwEsbZgAinPO8jn8aweIl3Yexj2NBNQuZMFVDqe4FS/aLn/nk35D/GqKzxFiqybsn6Y9qk3x/3v1qPrFXuyvZQ7H//2Q==) center/cover no-repeat;"></div>
+    <div class="sq">
+      <div class="img"><img src="images/DSCF2360.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwCbQLnRLe1d9QiEvHy/UdqS8vfDUqO0OnxgkfxZJHvwa423licCNidntVto7XBRXfkd8Vy2a6nRvsa0vi7WVhEFnMI0HACqBjnPWqX/AAlHib/n6f8ANa5u6s5VXfCxbHVf8KzvLuf7h/KtFfuZP0P/2Q==) center/cover no-repeat;"></div>
+      <div class="frame"></div>
+      <div class="tagbox">The Estate</div>
+    </div>
+  </div>
+
+  <section class="gallery">
+    <div class="ghead">
+      <div>
+        <div class="eyebrow">04 · The estate</div>
+        <h2 class="h2">The shared spaces, <em>where the days gather</em></h2>
+      </div>
+      <div class="gal-arrows"><button aria-label="Previous">&#8249;</button><button aria-label="Next">&#8250;</button></div>
+    </div>
+    <div class="gal-track">
+      <div class="gal-card"><img src="images/amphitheatre_sunset.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QCARXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAIdpAAQAAAABAAAATgAAAAAAAABIAAAAAQAAAEgAAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAAABigAwAEAAAAAQAAABAAAAAA/8AAEQgAEAAYAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMACQkJCQkJEAkJEBYQEBAWHhYWFhYeJh4eHh4eJi4mJiYmJiYuLi4uLi4uLjc3Nzc3N0BAQEBASEhISEhISEhISP/bAEMBCwwMEhESHxERH0szKjNLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS//dAAQAAv/aAAwDAQACEQMRAD8A6KPxfDcQZ8rLEdiMVKdUsZssoPTIz1zjpivNLdIokVUBOBjrVtJljbcNwOMda5FGa2Z2e690dNqeteRbM0MW1tvDMQBn2B5Ncj/wkuof3k/Skvtl5CUdiCeh7g1g/wBkn/nufy/+vVr2j3kZuML6I//Z) center/cover no-repeat;"><div class="cap">The stone amphitheatre</div></div>
+      <div class="gal-card"><img src="images/DSCF3036.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDz6R41tmiXDbmyfwrO8uLBbcA39zn+dBlcoE4wBjpzVoS2hnE7qQwI4GMYxzUt22KjFPcQTI0P2eNf4txFJ5X+yarFirbxg8ntTvtLf3f/AEL/ABoJsf/Z) center/cover no-repeat;"><div class="cap">The fireplace hall</div></div>
+      <div class="gal-card"><img src="images/DSCF2757.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDzuKLYWLFRvPAJweBVdpjBkx5Kjr36HFbKWs90kb7WM0ZxhRgFc5OfzrSuLG5jQO0ZVu4XrxgjoBXPNRW5cIPdGHBeq5MD8eXlj71P9rtPRv8AP41EJ9rPHHGq5ODuUFh+NG6T/Z/KhYeEtUZuo4uzP//Z) center/cover no-repeat;"><div class="cap">The communal table</div></div>
+      <div class="gal-card"><img src="images/DSCF2740.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDj7O5eNR5cRYuflbv8p9K1rm8jR0DsuWIYEc4GO/pXFRziKEoC249SrYH5Yq3ZbnjLhm8wYKgj5Tj3z/SuJ0U3c6L6G/NZnUbvyYgoVmBJYgL/AEyKuf8ACIP/AH7X8x/8VWFLd3M6rbJ8rg5IHJPcfgKPK1P1P/fJpKnJaJkuS7H/2Q==) center/cover no-repeat;"><div class="cap">A tent above the water</div></div>
+      <div class="gal-card"><img src="images/DSCF2868.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDNbxTpaBTBE7c87sDj25qFfFsYAHlZPTJB6+tczuv0AwIjk9Bjj9KT7TqJUHyVII9jSnUq92EYUztYvFlu5w0aY98jp71P/wAJPZf88k/76P8AhXEpHqDE/uYgCM9BT/s99/zxh/IVk5V+jZXLS7H/2Q==) center/cover no-repeat;"><div class="cap">The lake at dusk</div></div>
+      <div class="gal-card"><img src="images/DSCF3018.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDz/S/7RZ/ItXMjHnB5/nWg2o3Ql3+XhVyrLj+LOOtYun3F3ZuJowA2Oc81J5t0ylSeCxbHHcgn+VYOdVSstjpUINamtqF3fWuEmRFZhkYOf5E1lf2nfeqf98mor2SeY7iMYz+pzWbib1/QVUKlRx956kyhFPRH/9k=) center/cover no-repeat;"><div class="cap">The hall glowing after dark</div></div>
+    </div>
+  </section>
+
+  <div class="row" id="table">
+    <div class="txt">
+      <div class="coord">The table</div>
+      <h2 class="h2">Plant-based, organic, and made with <em>care</em></h2>
+      <p>Our menu celebrates the Algarve's finest plant-based, organic, and seasonal ingredients. Every dish is made with love and care, from the freshest produce of the farms close by, the highest quality ingredients prepared in the most natural way.</p>
+      <p>Every meal leaves you nourished and light: the body satisfied, the mind clear, quietly ready for the ceremony days. Served at a table set to the rhythm of the evening, each plate invites the body to relax and the senses to awaken.</p>
+    </div>
+    <div class="fig">
+      <div class="img"><img src="images/communal_table.jpg" alt="The long communal table" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDz+O7dso/b9K0DcTFNxwM8E9q2ItDU/OBuPUk+v0qOfT8bsDI4GPYHNc9ka8rMCS6w4iUD0+pp2Zv7prRl05ncOQPl4UgfrTPsU3/PQ01GPcTU77I//9k=) center/cover no-repeat;"><div class="tagbox">The communal table</div></div>
+      <div class="frame"></div>
+    </div>
+  </div>
+
+  <section class="cinbreak" aria-label="The fireplace hall">
+    <div class="cb-img"><img src="images/fireplace_arches.jpg" alt="The fireplace hall glowing at dusk" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAACgAAAAD/wAARCAAKABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDzfS2Id7hWRSOBuzz+RreW/uEiN0JIiudnKnb69M1ydn/j/OtRgPK8v+HrjtmlKrVTtGVkXClTavKOouozeXcpdu0TkfwoMYIHHXPQ81W/t+X+6PyX/Cq94BsY+1YlVCUrasznGN9Ef//Z) center/cover no-repeat;"></div>
+    <div class="cb-frame"></div>
+    <div class="cb-in">
+      <div class="cb-eyebrow">Where evenings gather</div>
+      <h2 class="cb-title">The fireplace <em>hall</em></h2>
+      <p class="cb-lead">Three arched doorways open onto a great stone hearth. When the sun drops, this is where the group returns, to warmth, to quiet, to each other.</p>
+      <button class="cb-readmore" type="button">See more</button>
+      <div class="cb-more">
+        <p>After ceremony days and quiet days alike, this is where the evening settles. The colossal fireplace draws everyone in after dark, for tea, soft conversation, or simply the fire.</p>
+        <p>Wild land and refined comfort, held in the same place, so the body can soften, trust, and let the nervous system truly settle.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="guides">
+    <div class="col">
+      <div class="eyebrow">What makes this different</div>
+      <h2 class="h2">The retreat doesn't end at <em>departure</em></h2>
+      <p>Most retreats end when you fly home, which makes it hard to integrate the potent teachings into our lives. Ours continues for <strong>six weeks</strong>, because the window where insight either anchors into your life or quietly fades is roughly six weeks long, and that is exactly what most retreats are missing. Led personally by your host Susana: weekly group circles, one-to-one sessions, a private community space, and curated practices, readings and rituals, a held container to carry the work home and make it real. The integration is guided by Susana and supported remotely by <strong>Lior Kritzman, Ph.D.</strong>, a clinical psychologist and psychedelic neuroscientist, Director of Knowledge and Development at MAPS Israel, so the container is held with clinical and scientific grounding as well as heart.</p>
+      <div class="eyebrow" style="margin-top:40px">Who guides you</div>
+      <div class="guides">
+        <div class="guide"><div class="gphoto"><img class="guide-photo" src="images/jose_marco.jpeg" alt="Marco and Josefina" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBARXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAGKADAAQAAAABAAAAEQAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/+IB2ElDQ19QUk9GSUxFAAEBAAAByAAAAAAEMAAAbW50clJHQiBYWVogB+AAAQABAAAAAAAAYWNzcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPbWAAEAAAAA0y0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJZGVzYwAAAPAAAAAkclhZWgAAARQAAAAUZ1hZWgAAASgAAAAUYlhZWgAAATwAAAAUd3RwdAAAAVAAAAAUclRSQwAAAWQAAAAoZ1RSQwAAAWQAAAAoYlRSQwAAAWQAAAAoY3BydAAAAYwAAAA8bWx1YwAAAAAAAAABAAAADGVuVVMAAAAIAAAAHABzAFIARwBCWFlaIAAAAAAAAG+iAAA49QAAA5BYWVogAAAAAAAAYpkAALeFAAAY2lhZWiAAAAAAAAAkoAAAD4QAALbPWFlaIAAAAAAAAPbWAAEAAAAA0y1wYXJhAAAAAAAEAAAAAmZmAADypwAADVkAABPQAAAKWwAAAAAAAAAAbWx1YwAAAAAAAAABAAAADGVuVVMAAAAgAAAAHABHAG8AbwBnAGwAZQAgAEkAbgBjAC4AIAAyADAAMQA2/8AAEQgAEQAYAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMACQkJCQkJEAkJEBYQEBAWHhYWFhYeJh4eHh4eJi4mJiYmJiYuLi4uLi4uLjc3Nzc3N0BAQEBASEhISEhISEhISP/bAEMBCwwMEhESHxERH0szKjNLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS//dAAQAAv/aAAwDAQACEQMRAD8A6PxJrExvn06FtsSgBvUnrj6VxRmjnJKMGxjP86T+0mlvHuZtryNuJ3fTr/hWtoOkWdpeNezEiNEjcqfu/MvORXE/ebZ1xsloZEm1UJU4Y1U3yetbuuWUMrOLfKLuymOwNcx/Zcn/AD0b86zsWf/Q4W6/4+4v+vUfzNddo3/Hnqf+e1cjdf8AH3F/16j+ZrrtG/489T/z2rjex1wNF/8AVR/7oqGpn/1Uf+6KhrI1P//Z) center/cover no-repeat;"></div><h3>Marco and Josefina</h3><div class="role">Ceremony · Andean lineage</div><p>Their paths crossed years ago in a cactus ceremony, and they have been together since. Committed to the path of self-growth, healing and awakening, studying this existence through various disciplines is at the core of their everyday life, woven into their family values and their relationship.</p><a class="readmore" href="#">Read more</a><div class="more-text"><p>Josefina is an architect, artist, yoga teacher and yogini, and a student of shamanic education who has worked with various lineages and plant medicines. Marco brings a wide range of global experience, from educator and fire keeper in sacred ceremonies to the world of high-performance sport, and is dedicated to studying the best way to deliver these sacred medicines, having lived and trained in the mountains of Peru.</p><p class="guide-quote">"We know we are not shamans. We believe the true shaman is the spirit of the cactus itself. These sacred plants have made everlasting changes in our journeys of life and evolution, and so, to give back, we want to share this medicine with those who are ready to receive it."</p></div></div>
+        <div class="guide"><div class="gphoto"><img class="guide-photo guide-photo--tall" src="images/susana.jpg" alt="Susana" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEqADAAQAAAABAAAAGAAAAAD/wAARCAAYABIDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDJuU8kFj2GaqTGWzvUtmbcHQMenBreaOKcSb+cAYHuT/hmse9t4pbuKaM7QvbHZeBj8K49D1JXurE/PqaOfWpsv2Bx9KP3nofyrM2P/9Biw4iDSfd8xS35NgfnVM2zTMJoj8i8BfqK1W/483/66J/7NUVj/wAen/Av6LXGtj12rlf7PN70fZpvetWipJuf/9k=) center/cover no-repeat;"></div><h3>Susana</h3><div class="role">Host · Interaction designer & integration guide</div><p>Dutch-Bolivian, with a childhood in La Paz and most of her life lived in the Netherlands, she carries a personal connection to the Andean medicine traditions this retreat is rooted in. By profession an interaction designer and technologist, she brings a precise, structured eye to how the week is planned and held.</p><a class="readmore" href="#">Read more</a><div class="more-text"><p>In Amsterdam she also trained and worked as a psychedelic integration guide, a space holder for people through deep inner journeys. She leads the preparation, the container of the week, and the six-week integration that follows.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="safety">
+    <div class="col">
+      <div class="eyebrow">How we hold you</div>
+      <h2 class="h2">Held safely, from the first call to the <em>last day</em></h2>
+      <p>Working with a medicine this old asks for real care. Here is how we hold the container, so you can let go knowing the practical side is handled.</p>
+      <div class="care">
+        <div class="care-item">
+          <div class="care-n">01</div>
+          <h3>Personal screening</h3>
+          <p>Every guest has a preparation and screening call before arrival. We go through your health and medication history together, and where needed alongside your own doctor, so the week is genuinely right for you.</p>
+        </div>
+        <div class="care-item">
+          <div class="care-n">02</div>
+          <h3>A doctor on call</h3>
+          <p>A medical doctor is on call for the retreat. Should anything ever be needed, support is close at hand throughout the days we work with the medicine.</p>
+        </div>
+        <div class="care-item">
+          <div class="care-n">03</div>
+          <h3>Held before and after</h3>
+          <p>The care does not begin or end with ceremony. Preparation beforehand and a six-week integration afterwards, led personally by Susana, mean you are accompanied the whole way through.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <div class="ghead">
+      <div>
+        <div class="eyebrow">05 · Your space</div>
+        <h2 class="h2">Eight luxury safari tents, <em>total seclusion</em></h2>
+      </div>
+      <div class="gal-arrows"><button id="galPrev" aria-label="Previous">&#8249;</button><button id="galNext" aria-label="Next">&#8250;</button></div>
+    </div>
+    <div class="gal-track" id="galTrack">
+      <div class="gal-card"><img src="images/DSCF2367.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDjYtxQvGjMB144FXrZpJUJJCYOOOvPvWYt9JHAYo+p4I9RV+11CFIw3l53OAR3FeQ6Uux6bmlbU3bOzj80xOCWHPAJrW/s6H+6/wD3yf8ACseOe/Vw8TEqcAlDhgB2zV77Ze+tx/33Wbwrbvcr21tkf//Z) center/cover no-repeat;"><div class="cap">Inside your tent</div></div>
+      <div class="gal-card"><img src="images/DSCF2361.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDkL62vtPnFrcRYdiAACGyT06fWkWG6inVd4RmyMEHqOo+tR3uqS3kjT20KwR7yVViGII64wAMfhV77Tp8sBM0X73g5xjJOMkc4/lXlOjK1rHrqou4faGdvKkVhJ0C4OT9Kf5Vz/wA8Zf8Avg/4U9LuSLUFv0zsV8oehUf/AFq6T/hKpf8An4lrB0H0NXVP/9k=) center/cover no-repeat;"><div class="cap">The bed</div></div>
+      <div class="gal-card"><img src="images/DSCF2338.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwB0utPfq0d0xcYIBYk1yU/h+BfmxI2fQdP0rb0/TZJT5lzlUwMDPJ4/Sunn1O+A2IVwBjlRmvOj7ulzt5XJXsedW2kwxHzCdoDEANx2rS+zxeq/nU2pw/aMbhjBzn371l/Yk9f0q+a4uSx//9k=) center/cover no-repeat;"><div class="cap">The veranda bathtub, over the lake</div></div>
+      <div class="gal-card"><img src="images/DSCF2602.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDnbXT4baQS3Kf6Pg5+bDZOOvbFb9/ZaMLlY7YyBWfCr+BzzmuS1O4ELi3jliMbnYSc4Hr2zxXR/bN8pntWtpCXDMp3Hsc7RtHrkV5kYvlu7fM7GtbWKV1o0Ed28QVvIIVkfPPIyQw+pqH+xrD1H5CnXk0gvVu2k2nYFKc89v0pf7R9xWLU3rFmqcFpJH//2Q==) center/cover no-repeat;"><div class="cap">An open-air canopy bed</div></div>
+      <div class="gal-card"><img src="images/DSCF2633.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwDmra3F0yxQpvkwSdgbGR059ajkImEUUk2xd2MZyQceh75qvp+pLFHFCVEbI25nXlie3fHStq8Md62bOOGN5W3Dc3zAjufr7Vxui0rROhTV9Sosmr6SsmmXQIjlDAFl4x3IPbPpVDy0/vCt3VrnUIrOCyv51cLysaNu24GPmPUnrj2rm/OT0/Q1rCNlqRKWuh//2Q==) center/cover no-repeat;"><div class="cap">Rest and restoration</div></div>
+    </div>
+  </section>
+
+  <section class="gallery reviews" id="reviews">
+    <div class="ghead">
+      <div>
+        <div class="eyebrow">In their words</div>
+        <h2 class="h2">What guests carry <em>home</em></h2>
+      </div>
+      <div class="gal-arrows"><button aria-label="Previous">&#8249;</button><button aria-label="Next">&#8250;</button></div>
+    </div>
+    <div class="gal-track">
+      <div class="gal-card rev-photo"><img src="images/cliff.jpg" alt="The wild Atlantic coast at sunset" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGKADAAQAAAABAAAAEAAAAAD/wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAC/9oADAMBAAIRAxEAPwD0K58TW1sDtrkNS8bXSqfs+Mg9MZrzi71b7SGiZjsPc9KjW+gh+eEqXwQzNk8nqRUucYebLUJzemiOh1TW/EMx32shAxubAAC+3I/GsL+2/E3/AD8fqtUXu/MypOQeSAcDNRfL/cP5/wD16x9vNG7oQlqf/9k=) center/cover no-repeat;"><div class="cap">The wild Atlantic, a short drive west</div></div>
+      <div class="rev-card">
+        <div class="rev-stars" aria-hidden="true">★★★★★</div>
+        <p class="rev-text">Attending one of Marco's San Pedro ceremonies was one of the most beautiful and unforgettable experiences of my life. From the moment I arrived, I felt surrounded by love, care, and genuine intention, the space so safe and peaceful, held with such wisdom and respect.</p>
+        <button class="rev-more">Read the full review</button>
+        <div class="rev-name">Jeff Low</div>
+        <div class="rev-full" hidden>
+          <div class="rev-stars" aria-hidden="true">★★★★★</div>
+          <p>Attending one of Marco's San Pedro ceremonies was one of the most beautiful and unforgettable experiences of my life. From the moment I arrived, I felt surrounded by love, care, and genuine intention. The space they created was incredibly safe, peaceful, and held with such wisdom and respect. Every detail, from the powerful medicine and beautiful music to the stunning natural surroundings, the prayers, and the heartfelt guidance throughout the day, came together in a way that felt truly magical.</p>
+          <p>The journey allowed me to go deeper into my heart and my feelings than I ever imagined possible. It was a profound experience of connection, healing, and self-discovery that I will always carry with me.</p>
+          <p>I'm deeply grateful for everything Marco and the team shared. Their presence, compassion, and integrity made all the difference, and I couldn't have asked for better facilitators to guide such a sacred journey.</p>
+          <p>If you're feeling called to this work, I can wholeheartedly recommend it. It was a truly transformative experience that I'll treasure forever.</p>
+          <div class="rev-name">Jeff Low</div>
+        </div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars" aria-hidden="true">★★★★★</div>
+        <p class="rev-text">One of the best experiences I have ever had with plant medicines. Marco and Josefina prepared the Wachuma medicine with so much love and dedication, the whole day designed around the Four Elements, surrounded by pristine nature in the south of Portugal.</p>
+        <button class="rev-more">Read the full review</button>
+        <div class="rev-name">Matteo</div>
+        <div class="rev-full" hidden>
+          <div class="rev-stars" aria-hidden="true">★★★★★</div>
+          <p>I attended Marco and Josefina's Wachuma ceremony and it was one of the best experiences I have ever had with plant medicines in the Algarve, Portugal. Marco and Josefina prepared the Wachuma medicine with a lot of love and dedication. The experience is designed around the Four Elements, surrounded by pristine nature in the south of Portugal.</p>
+          <p>The medicine came into my being beautifully and gently, at the same time making itself very present and helping me to break patterns and see beauty everywhere.</p>
+          <p>There was space and time to share about the journey afterwards around the fire and receive support in collecting all my parts and anchoring down what I had experienced and shifted within myself. Marco and Josefina were always very attentive and ready to support us throughout the day with their presence and care. I would definitely come back again.</p>
+          <div class="rev-name">Matteo</div>
+        </div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars" aria-hidden="true">★★★★★</div>
+        <p class="rev-text">Receiving the presence of Josefina and Marco was a true blessing. Such genuine souls, humble and content. Their gentle, calm, and grounded energy felt so familiar and beautiful. The container felt safe, held with great trust and a genuine honoring of tradition.</p>
+        <button class="rev-more">Read the full review</button>
+        <div class="rev-name">Julienne</div>
+        <div class="rev-full" hidden>
+          <div class="rev-stars" aria-hidden="true">★★★★★</div>
+          <p>Receiving the presence of Josefina and Marco was a true blessing. Such genuine souls, humble and content. Their gentle, calm, and grounded energy felt so familiar and beautiful.</p>
+          <p>I loved witnessing the balance between vulnerability and softness while remaining centered in service, inviting human joy and realness. The container felt safe, held with great trust and a genuine honoring of tradition, which I deeply appreciated.</p>
+          <p>I am grateful that Josefina and Marco carry this responsibility with such sovereignty and devotion.</p>
+          <div class="rev-name">Julienne</div>
+        </div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars" aria-hidden="true">★★★★★</div>
+        <p class="rev-text">I'm beyond grateful to Josefina and Marco for the care, love, and kindness with which they guided and held me throughout the entire ceremony. The love they have for their work, and the deep respect with which they carry it out, is truly unique and inspiring.</p>
+        <button class="rev-more">Read the full review</button>
+        <div class="rev-name">Marina</div>
+        <div class="rev-full" hidden>
+          <div class="rev-stars" aria-hidden="true">★★★★★</div>
+          <p>I'm beyond grateful to Josefina and Marco for the care, love, and kindness with which they guided and held me throughout the entire ceremony.</p>
+          <p>The love they have for their work, and above all the deep respect with which they carry it out, is truly unique and inspiring. I have nothing but gratitude and admiration for them, and for every single person who shared this beautiful day together. It was an experience I will carry in my heart forever.</p>
+          <div class="rev-name">Marina</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reserve">
+    <div class="col">
+      <div class="eyebrow">What's included</div>
+      <ul class="inc">
+        <li>7 nights in a private luxury safari tent</li>
+        <li>All vegetarian, organic, plant-based meals</li>
+        <li>Three San Pedro (Huachuma) ceremonies</li>
+        <li>Sweatlodge and cacao closing circle</li>
+        <li>Daily yoga, breathwork, sound healing, fire circles</li>
+        <li>Private bodywork and flower baths</li>
+        <li>Pre-retreat preparation and screening call</li>
+        <li>A medical doctor on call throughout</li>
+        <li>Six-week post-retreat integration program</li>
+        <li>Exclusive use of the full 80-ha estate</li>
+        <li>Airport transfers</li>
+      </ul>
+      <div class="eyebrow" style="margin-top:32px">Not included</div>
+      <ul class="inc no">
+        <li>Flights</li><li>Travel insurance</li><li>Optional add-on treatments</li><li>Personal expenses</li>
+      </ul>
+
+      <div class="pricecard">
+        <div class="big">€5,555<small>per person · all-inclusive · 8 spots only</small></div>
+        <a href="#apply" class="cta"><span class="ring">→</span> Reserve a place</a>
+      </div>
+
+      <div class="eyebrow" style="margin-top:44px">The medicine</div>
+      <h2 class="h2">San Pedro, known in the Andes as <em>Huachuma</em></h2>
+      <div class="med-grid">
+      <p>San Pedro is one of the oldest plant medicines in the Americas, used by Andean healers for thousands of years for clarity, insight, and connection to the natural world. It comes from a tall cactus that grows high in the mountains of Peru and Ecuador. San Pedro is a gentle, grounded medicine which encourages an easier integration into our day-to-day lives. It opens the heart rather than floods the senses, and we work with it with the care and respect a tradition this old deserves.</p>
+      <p>The ceremony unfolds over a single, unhurried day: a ceremonial walk immersed in nature, following the four-altar design, one altar for each of the elements. The medicine is offered at each altar, and over the hours it arrives gently, in waves. Most people describe a softening: the noise of ordinary life recedes, the senses sharpen, and a steady, warm sense of presence settles in. There is nothing to perform and nowhere to be, and a small, experienced team holds the space throughout.</p>
+      </div>
+      <p class="med-close">People come to Huachuma for many reasons, and rarely the ones they expected. Some arrive with a question they cannot think their way out of, some with a grief or a decision, some with only a quiet sense of having drifted from themselves. What the medicine tends to offer is not an answer but a clearing: a return to perspective, to the heart, and to a feeling of connection that is easy to lose in a busy life. Most people leave steadier, and clearer about what matters.</p>
+
+      <p class="disclaimer">This retreat offers ceremonial, spiritual and wellbeing practices. It is not medical treatment and makes no medical claims. Participants are responsible for their own choices within the ceremonial container. By applying, guests confirm they have read and accept the full terms and screening requirements.</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="apply">
+    <div class="col">
+      <div class="eyebrow">Reserve your place</div>
+      <h2 class="h2">Apply to join <em>Recalibrate</em></h2>
+      <p class="lede">Places are limited to eight, and every guest is personally screened. This is not a checkout, it is the first conversation. Tell us a little about you and we will be in touch to talk through fit, readiness, and the right next step.</p>
+
+      <button type="button" class="apply-toggle" id="applyToggle">Start your application <span aria-hidden="true">&#8594;</span></button>
+
+      <div class="apply-body" id="applyBody" hidden>
+      <div class="safety">
+        <div class="eyebrow" style="color:#b0563d">Please read before applying</div>
+        <p>For your safety, San Pedro is not right for everyone. You cannot take part if any of the following apply to you:</p>
+        <ul class="excl">
+          <li>You take lithium, or an MAOI antidepressant</li>
+          <li>You have a serious heart condition, a pacemaker, or uncontrolled high blood pressure</li>
+          <li>You have a personal or family history of psychosis, schizophrenia, or bipolar disorder</li>
+          <li>You take antipsychotic medication</li>
+          <li>You are pregnant or breastfeeding</li>
+        </ul>
+        <p class="fine">If you take an SSRI or SNRI antidepressant, taking part may still be possible, but only after tapering off under your doctor's supervision, which we will discuss on your screening call. This form is not medical advice. Final clearance is made together with our facilitators and, where needed, your own doctor.</p>
+      </div>
+
+      <form name="apply" method="POST" class="applyform">
+        <input type="hidden" name="_subject" value="New Recalibrate retreat application">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_cc" value="pedralva.retreat@protonmail.com">
+        <p hidden><label>Leave this empty: <input name="_honey"></label></p>
+        <div class="fgrid">
+          <label>Full name<input type="text" name="name" required></label>
+          <label>Age<input type="number" name="age" min="18" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Phone (with country code)<input type="tel" name="phone"></label>
+          <label>Country of residence<input type="text" name="country"></label>
+          <label>Preferred language<input type="text" name="language"></label>
+        </div>
+        <label class="full">Have you worked with plant medicine or psychedelics before? If so, briefly what and when.<textarea name="experience" rows="3"></textarea></label>
+        <label class="full">Are you currently taking any medications or supplements? Please list all, including over-the-counter.<textarea name="medications" rows="2"></textarea></label>
+        <label class="full">Any physical or mental health conditions we should know about?<textarea name="health" rows="2"></textarea></label>
+        <label class="full">Why this retreat, and why now?<textarea name="intention" rows="3"></textarea></label>
+        <label class="check"><input type="checkbox" name="confirm" required> I have read the note above, none of the exclusions apply to me, and my answers are honest and complete. I understand acceptance follows a screening conversation.</label>
+        <button type="submit" class="cta apply-btn"><span class="ring">&#8594;</span> Send my application</button>
+        <p class="applynote">A member of our team reads every application personally and will be in touch. Prefer to ask first? Email <a href="#" class="email-open">pedralva.retreat@protonmail.com</a>.</p>
+      </form>
+      <div class="applysuccess" id="applySuccess" hidden>
+        <div class="as-circle">&#10003;</div>
+        <h3>Thank you. We have your application.</h3>
+        <p>A member of our team reads every application personally. We will be in touch within a few days to arrange your screening conversation.</p>
+        <p class="fine">Nothing to do for now. If you want to reach us sooner, write to <a href="#" class="email-open">pedralva.retreat@protonmail.com</a>.</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="mailsheet" id="mailSheet" hidden>
+    <div class="ms-card" role="dialog" aria-modal="true" aria-label="Choose how to write to us">
+      <button class="ms-x" id="msClose" type="button" aria-label="Close">&#10005;</button>
+      <div class="ms-title">pedralva.retreat@protonmail.com</div>
+      <a class="ms-row" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&fs=1&to=pedralva.retreat@protonmail.com&su=Recalibrate%20retreat"><span>Gmail</span><span class="s">opens in browser</span></a>
+      <a class="ms-row" target="_blank" rel="noopener" href="https://outlook.live.com/mail/0/deeplink/compose?to=pedralva.retreat@protonmail.com&subject=Recalibrate%20retreat"><span>Outlook</span><span class="s">opens in browser</span></a>
+      <a class="ms-row" href="mailto:pedralva.retreat@protonmail.com?subject=Recalibrate%20retreat"><span>My mail app</span><span class="s">default</span></a>
+      <button class="ms-row" id="msCopy" type="button"><span>Copy address</span><span class="s" id="msCopyState">tap to copy</span></button>
+    </div>
+  </div>
+
+  <div class="fullfoot">
+    <img src="images/footer_dusk.jpg" alt="" loading="lazy" decoding="async" style="background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAEKADAAQAAAABAAAAGAAAAAD/wAARCAAYABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwAJCQkJCQkQCQkQFhAQEBYeFhYWFh4mHh4eHh4mLiYmJiYmJi4uLi4uLi4uNzc3Nzc3QEBAQEBISEhISEhISEhI/9sAQwELDAwSERIfEREfSzMqM0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL/90ABAAB/9oADAMBAAIRAxEAPwDhLKx3sTndtPWr72Ax0rkbGcxSgFyinGcE/wBK0/7avbZyqyeaueNwz/8AXreNZLSxairXZ//Q8ftIyZFkYBkBGQTjP5VfNrCzFnk2g9lH+NVrX/VfjVg9K1UFuUn0P//Z) center/cover no-repeat;">
+    <div class="ff-circ ff-c1"></div>
+    <div class="ff-circ ff-c2"></div>
+    <div class="ff-circ ff-c3"></div>
+    <div class="ff-in">
+      <div class="ff-w">Come back to yourself.</div>
+      <a class="ff-cta" href="#apply">Reserve a place</a>
+      <div class="ff-meta">Pedralva · Aljezur · Algarve · 12 to 19 October 2026</div>
+    </div>
+  </div>
+
+  <div class="site-ledger">
+    <div class="slr"><b>Hand-built</b><span>one file, no frameworks, no templates.</span></div>
+    <div class="slr"><b>Accessible</b><span>keyboard operable, reduced-motion aware, contrast audited.</span></div>
+    <div class="slr"><b>SEO-ready</b><span>semantic structure, Open Graph, structured data.</span></div>
+    <div class="slr"><b>Agent-optimized</b><span>llms.txt and structured data: when an AI assistant reads this site, it understands the retreat.</span></div>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/split-type@0.3.4/umd/index.min.js"></script>
+<script>
+// split the word into 3D letters
+(function(){
+  var word='RECALIBRATE', g=document.getElementById('ghost'), html='';
+  for(var i=0;i<word.length;i++){ html+='<span class="letter">'+word[i]+'</span>'; }
+  g.innerHTML=html;
+})();
+
+var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Lenis smooth scroll, synced to GSAP
+if(window.Lenis && !reduce){
+  var lenis=new Lenis({ duration:1.1, smoothWheel:true });
+  lenis.on('scroll', function(){ if(window.ScrollTrigger) ScrollTrigger.update(); });
+  gsap.ticker.add(function(t){ lenis.raf(t*1000); });
+  gsap.ticker.lagSmoothing(0);
+}
+
+// scroll-driven: pin the hero, letters fall back + tilt + fade, staggered, then snap
+if(window.gsap && window.ScrollTrigger && !reduce){
+  gsap.registerPlugin(ScrollTrigger);
+
+  // signature ease for the whole-site feel
+  var EASE = 'expo.out';
+
+  // scroll-reveal: containers fade and rise as they enter
+  gsap.utils.toArray('.row, .circ-row, .bleed, .feature, .twoup').forEach(function(el){
+    gsap.from(el, { y:44, opacity:0, duration:1.1, ease:EASE,
+      scrollTrigger:{ trigger:el, start:'top 86%' } });
+  });
+
+  // split-text headline reveals: words rise as the heading enters
+  if(window.SplitType){
+    gsap.utils.toArray('.h2, .masthead h1').forEach(function(h){
+      var s = new SplitType(h, { types:'lines,words', lineClass:'split-line', wordClass:'split-word' });
+      gsap.from(s.words, { yPercent:115, opacity:0, duration:1, ease:EASE, stagger:0.05,
+        scrollTrigger:{ trigger:h, start:'top 88%' } });
+    });
+  }
+
+  // parallax depth: photos drift slower than the page
+  gsap.utils.toArray('.fig .img img, .bleed .sq .img img, .feature img, .twoup .cell img, .bleed-bg img').forEach(function(img){
+    gsap.fromTo(img, { yPercent:-6 }, { yPercent:6, ease:'none',
+      scrollTrigger:{ trigger:img.parentElement, start:'top bottom', end:'bottom top', scrub:true } });
+  });
+
+  // cinematic breaks now stack image-over-text; no parallax drift needed
+
+  // journey: the numeral and the whole line fall in, character by character, with 3D depth
+  gsap.utils.toArray('.j-day').forEach(function(d){
+    var n = d.querySelector('.j-num span');
+    var numTargets = n ? [n] : [];
+    if(window.SplitType && n){
+      var sn = new SplitType(n, { types:'chars', charClass:'j-char' });
+      if(sn.chars && sn.chars.length){ numTargets = sn.chars; }
+    }
+    // the "Day" label rises from below
+    gsap.from(d.querySelectorAll('.j-num i'), { yPercent:110, opacity:0, duration:.9, ease:EASE,
+      scrollTrigger:{ trigger:d, start:'top 86%' } });
+    // the numeral digits fall in from above and settle
+    if(numTargets.length){
+      gsap.from(numTargets, { yPercent:-135, opacity:0, duration:1.05, ease:EASE, stagger:0.09,
+        scrollTrigger:{ trigger:d, start:'top 86%' } });
+    }
+    // the whole line falls in letter by letter, each flipping down for depth
+    var line = d.querySelector('.j-line');
+    if(window.SplitType && line && window.matchMedia('(min-width:760px)').matches){
+      var sl = new SplitType(line, { types:'words,chars', charClass:'jl-char' });
+      var lt = (sl.chars && sl.chars.length) ? sl.chars : [line];
+      gsap.from(lt, { yPercent:-55, opacity:0, rotationX:-90, transformOrigin:'50% 0%',
+        duration:.6, ease:'back.out(1.4)', stagger:0.01,
+        scrollTrigger:{ trigger:d, start:'top 86%' } });
+    } else if(line){
+      gsap.from(line, { yPercent:110, opacity:0, duration:.9, ease:EASE,
+        scrollTrigger:{ trigger:d, start:'top 86%' } });
+    }
+    // scroll-tracked scale: the numeral grows toward screen-centre as the row passes
+    if(n){ gsap.fromTo(n, { scale:.9 }, { scale:1.04, ease:'none', transformOrigin:'left center',
+      scrollTrigger:{ trigger:d, start:'top 90%', end:'bottom 40%', scrub:true } }); }
+  });
+
+  // lake circle: grows as the cursor approaches (lerped), breathing continues underneath
+  var lakeCirc = document.querySelector('.circ');
+  if(lakeCirc && window.matchMedia('(pointer:fine)').matches && window.matchMedia('(min-width:761px)').matches){
+    var cNow=1, cTarget=1;
+    window.addEventListener('mousemove', function(e){
+      var r=lakeCirc.getBoundingClientRect();
+      var cx=r.left+r.width/2, cy=r.top+r.height/2;
+      var d2=Math.hypot(e.clientX-cx, e.clientY-cy);
+      var prox=Math.max(0, 1 - d2/(r.width*0.95));
+      cTarget = 1 + prox*0.07;
+    }, { passive:true });
+    (function tickCirc(){
+      cNow += (cTarget-cNow)*0.08;
+      lakeCirc.style.transform = 'translateY(-50%) scale('+cNow.toFixed(4)+')';
+      requestAnimationFrame(tickCirc);
+    })();
+  }
+
+  // gallery cards drift up one after another as the track enters view
+  gsap.utils.toArray('.gallery').forEach(function(g){
+    gsap.from(g.querySelectorAll('.gal-card'), { y:40, opacity:0, duration:.9, ease:EASE, stagger:0.07,
+      scrollTrigger:{ trigger:g, start:'top 80%' } });
+  });
+
+  // scroll-velocity skew: images lean subtly with scroll speed, then settle (lerp)
+  var skewTargets = [];
+  var sk = { v:0 }, proxy = { s:0 };
+  ScrollTrigger.create({
+    onUpdate: function(self){
+      var vel = self.getVelocity();
+      var s = gsap.utils.clamp(-2.2, 2.2, vel / -380);
+      if(Math.abs(s) > Math.abs(proxy.s)){
+        proxy.s = s;
+        gsap.to(proxy, { s:0, duration:.7, ease:'power3.out',
+          onUpdate:function(){ skewTargets.forEach(function(el){ el.style.transform = el.style.transform.replace(/skewY\([^)]*\)/,'') + ' skewY('+proxy.s+'deg)'; }); } });
+      }
+    }
+  });
+
+}
+
+// magnetic pull on the gallery arrows (extends the CTA effect)
+document.querySelectorAll('.gal-arrows button').forEach(function(btn){
+  btn.addEventListener('mousemove',function(e){ var r=btn.getBoundingClientRect(); var x=e.clientX-r.left-r.width/2, y=e.clientY-r.top-r.height/2; btn.style.transform='translate('+(x*0.22)+'px,'+(y*0.3)+'px)'; });
+  btn.addEventListener('mouseleave',function(){ btn.style.transform=''; });
+});
+</script>
+
+<div class="lb" id="lb">
+  <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+  <div class="lb-inner">
+    <div class="lb-media"><img id="lbImg" alt=""></div>
+    <div class="lb-info">
+      <div class="lb-cat">Pedralva · Aljezur · Algarve</div>
+      <div class="lb-title" id="lbTitle"></div>
+      <div class="lb-desc" id="lbDesc"></div>
+      <button class="lb-readmore" id="lbReadmore" type="button" hidden>Read more</button>
+      <div class="lb-more" id="lbMore"></div>
+    </div>
+  </div>
+  <div class="lb-counter" id="lbCounter"></div>
+</div>
+<script>
+(function(){
+  var lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),
+      lbTitle=document.getElementById('lbTitle'),lbDesc=document.getElementById('lbDesc'),
+      lbMore=document.getElementById('lbMore'),lbReadmore=document.getElementById('lbReadmore'),
+      lbCounter=document.getElementById('lbCounter');
+  // rich descriptions keyed by caption; amphitheatre + fireplace carry a "read more" panel
+  var INFO={
+    'The stone amphitheatre':{desc:'Open to the sky and acoustically alive, the gathering circle of the estate.',more:'<p>Hand-laid stone, set into the hillside in the oldest shape there is: the circle. There is something archetypal about it, a form built for gathering since long before us, and it gives the estate its character. The stones hold the day\'s warmth into the evening, and a whisper carries clean across the ring.</p><p>Through the week it becomes the gravitational centre of the retreat: the opening circle at dusk, sound baths and sharing circles, and the closing that sends everyone home. Ceremony itself is held out on the land, in open nature.</p>'},
+    'The fireplace hall':{desc:'Three arched doorways open onto a great stone hearth, where evenings gather.',more:'<p>After ceremony days and quiet days alike, this is where the evening settles. The colossal fireplace draws everyone in after dark, for tea, soft conversation, or simply the fire.</p><p>Wild land and refined comfort, held in the same place.</p>'},
+    'The hall glowing after dark':{desc:'The stone hall glowing gold after dark, doors open to the evening.'},
+    'The communal table':{desc:'One long table for the whole group, plant-based meals shared slowly.'},
+    'A tent above the water':{desc:'A private safari tent tucked into the cork oaks, its deck reaching to the lake.'},
+    'The lake at dusk':{desc:'The natural pool at the soul of the estate, still and quiet at dusk.'},
+    'The Valley':{desc:'Eighty private hectares of cork oak, wildflower and birdsong.'},
+    'The Estate':{desc:'Between the wild Atlantic to the west and the calm Algarve interior to the east.'}
+  };
+  function titleFor(box){var c=box.querySelector('.cap, .feature-cap-inner, .tagbox');return c?c.textContent.trim():'';}
+  var boxes=document.querySelectorAll('.twoup .cell, .feature, .fig .img, .circ, .bleed .sq .img, .gal-card, .gphoto');
+  var items=[],seen={};
+  boxes.forEach(function(box){var img=box.querySelector('img');if(!img)return;var src=img.getAttribute('src');if(seen[src])return;seen[src]=true;var t=titleFor(box);var inf=INFO[t]||{};items.push({src:src,title:t,desc:inf.desc||'',more:inf.more||''});});
+  var idx=0;
+  function show(i){idx=(i+items.length)%items.length;var it=items[idx];lbImg.setAttribute('src',it.src);lbTitle.textContent=it.title;lbDesc.textContent=it.desc;
+    lbMore.innerHTML=it.more||'';lbMore.classList.remove('open');
+    if(it.more){lbReadmore.hidden=false;lbReadmore.textContent='Read more';}else{lbReadmore.hidden=true;}
+    lbCounter.textContent=(idx+1)+' / '+items.length;}
+  lbReadmore.addEventListener('click',function(e){e.stopPropagation();var open=lbMore.classList.toggle('open');lbReadmore.textContent=open?'Read less':'Read more';});
+  function openSrc(src){var f=-1;for(var k=0;k<items.length;k++){if(items[k].src===src){f=k;break;}}show(f<0?0:f);lb.classList.add('open');document.body.style.overflow='hidden';}
+  function close(){lb.classList.remove('open');document.body.style.overflow='';}
+  boxes.forEach(function(box){box.addEventListener('click',function(e){var img=box.querySelector('img');if(!img)return;e.stopPropagation();openSrc(img.getAttribute('src'));});});
+  document.getElementById('lbClose').addEventListener('click',function(e){e.stopPropagation();close();});
+  document.getElementById('lbPrev').addEventListener('click',function(e){e.stopPropagation();show(idx-1);});
+  document.getElementById('lbNext').addEventListener('click',function(e){e.stopPropagation();show(idx+1);});
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('lb-inner')||e.target.classList.contains('lb-media'))close();});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();else if(e.key==='ArrowLeft')show(idx-1);else if(e.key==='ArrowRight')show(idx+1);});
+  // magnetic pull on the lightbox glass buttons (hero-style)
+  [document.getElementById('lbClose'),document.getElementById('lbPrev'),document.getElementById('lbNext')].forEach(function(btn){
+    if(!btn)return;
+    var base = btn.classList.contains('lb-nav') ? 'translateY(-50%) ' : '';
+    btn.addEventListener('mousemove',function(e){ var r=btn.getBoundingClientRect(); var x=e.clientX-r.left-r.width/2, y=e.clientY-r.top-r.height/2; btn.style.transform=base+'translate('+(x*0.3).toFixed(1)+'px,'+(y*0.3).toFixed(1)+'px)'; });
+    btn.addEventListener('mouseleave',function(){ btn.style.transform=base; });
+  });
+})();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('.gallery').forEach(function(g){
+    var track=g.querySelector('.gal-track'); if(!track) return;
+    var btns=g.querySelectorAll('.gal-arrows button');
+    function step(){ var c=track.querySelector('.gal-card'); return c ? c.getBoundingClientRect().width+18 : 400; }
+    if(btns[0]) btns[0].addEventListener('click',function(){ track.scrollBy({left:-step(),behavior:'smooth'}); });
+    if(btns[1]) btns[1].addEventListener('click',function(){ track.scrollBy({left:step(),behavior:'smooth'}); });
+  });
+})();
+</script>
+<script>
+(function(){
+  // nav smooth-scroll to sections
+  document.querySelectorAll('.nav-links a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var sel=a.getAttribute('href'); if(sel.length<2) return;
+      var t=document.querySelector(sel); if(!t) return; e.preventDefault();
+      if(window.lenis && lenis.scrollTo) lenis.scrollTo(t,{offset:-20,duration:1.2}); else t.scrollIntoView({behavior:'smooth'});
+    });
+  });
+  // logo: click to return to top
+  var brand=document.getElementById('brand');
+  function toTop(e){ if(e) e.preventDefault(); if(window.lenis && lenis.scrollTo) lenis.scrollTo(0,{duration:1.2}); else window.scrollTo({top:0,behavior:'smooth'}); }
+  if(brand) brand.addEventListener('click',toTop);
+  var tnLogo=document.getElementById('tnLogo');
+  if(tnLogo) tnLogo.addEventListener('click',toTop);
+  // logo scroll-progress ring
+  var btProg=document.getElementById('btProg');
+  function updProg(p){ if(btProg) btProg.style.strokeDashoffset=String(100-Math.max(0,Math.min(1,p))*100); }
+  if(window.lenis){ lenis.on('scroll',function(e){ updProg(e.progress||0); }); }
+  else { window.addEventListener('scroll',function(){ var h=document.documentElement; updProg(h.scrollTop/((h.scrollHeight-h.clientHeight)||1)); }); }
+  // logo: switch to the light-background glass tint once past the hero
+  var brandEl=document.getElementById('brand'), heroEl=document.getElementById('hero');
+  function updLight(){ if(!brandEl||!heroEl) return; var h=heroEl.getBoundingClientRect().height; var on=window.scrollY > h*0.62; brandEl.classList.toggle('on-light', on); var tn=document.getElementById('topnav'); if(tn) tn.classList.toggle('on-light', on); var mb=document.getElementById('mnavBtn'); if(mb) mb.classList.toggle('on-light', on); }
+  updLight(); window.addEventListener('scroll',updLight,{passive:true});
+  // mobile burger menu
+  (function(){
+    var btn=document.getElementById('mnavBtn'), menu=document.getElementById('mmenu'), closeBtn=document.getElementById('mmenuClose');
+    if(!btn||!menu) return;
+    function openMenu(){ menu.classList.add('open'); menu.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; }
+    function closeMenu(){ menu.classList.remove('open'); menu.setAttribute('aria-hidden','true'); document.body.style.overflow=''; }
+    btn.addEventListener('click',openMenu);
+    if(closeBtn) closeBtn.addEventListener('click',closeMenu);
+    menu.addEventListener('click',function(e){ if(e.target===menu) closeMenu(); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeMenu(); });
+    menu.querySelectorAll('a[href^="#"]').forEach(function(a){
+      a.addEventListener('click',function(e){
+        var sel=a.getAttribute('href'); var t=document.querySelector(sel); if(!t) return;
+        e.preventDefault(); closeMenu();
+        setTimeout(function(){ if(window.lenis && lenis.scrollTo) lenis.scrollTo(t,{offset:-10,duration:1.1}); else t.scrollIntoView({behavior:'smooth'}); }, 60);
+      });
+    });
+  })();
+  // magnetic buttons
+  document.querySelectorAll('.cta, .ff-cta').forEach(function(btn){
+    btn.addEventListener('mousemove',function(e){ var r=btn.getBoundingClientRect(); var x=e.clientX-r.left-r.width/2, y=e.clientY-r.top-r.height/2; btn.style.transform='translate('+(x*0.18)+'px,'+(y*0.28)+'px)'; });
+    btn.addEventListener('mouseleave',function(){ btn.style.transform=''; });
+  });
+  // hero mouse-parallax: the word leads, the image sits back (depth)
+  var hero=document.getElementById('hero'); if(!hero || window.matchMedia('(pointer:coarse)').matches) return;
+  var ghost=document.getElementById('ghost'), bg=hero.querySelector('.scene-bg'), fg=hero.querySelector('.scene-fg');
+  var tx=0,ty=0,cx=0,cy=0;
+  hero.addEventListener('mousemove',function(e){ var r=hero.getBoundingClientRect(); tx=(e.clientX-r.left)/r.width-0.5; ty=(e.clientY-r.top)/r.height-0.5; });
+  hero.addEventListener('mouseleave',function(){ tx=0; ty=0; });
+  (function raf(){ cx+=(tx-cx)*0.06; cy+=(ty-cy)*0.06;
+    if(ghost) ghost.style.transform='translate('+(cx*-20)+'px,'+(cy*-12)+'px)';
+    if(fg) fg.style.transform='scale(1.05) translate('+(cx*15)+'px,'+(cy*9)+'px)';
+    requestAnimationFrame(raf); })();
+})();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('.readmore').forEach(function(link){
+    link.addEventListener('click',function(e){
+      e.preventDefault();
+      var more = link.nextElementSibling;
+      if(!more || !more.classList.contains('more-text')) return;
+      var open = more.classList.toggle('open');
+      link.firstChild.nodeType===3 ? link.firstChild.textContent = (open?'Read less':'Read more') : link.textContent=(open?'Read less':'Read more');
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.topnav a'));
+  var map=links.map(function(a){var t=document.querySelector(a.getAttribute('href'));return{a:a,el:t};}).filter(function(m){return m.el;});
+  if(!map.length||!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ map.forEach(function(m){ m.a.classList.toggle('active', m.el===e.target); }); } });
+  },{rootMargin:'-45% 0px -45% 0px',threshold:0});
+  map.forEach(function(m){io.observe(m.el);});
+})();
+(function(){
+  var items=document.querySelectorAll('.topnav a');
+  items.forEach(function(a){
+    a.addEventListener('mousemove',function(e){
+      var r=a.getBoundingClientRect();
+      var x=e.clientX-(r.left+r.width/2), y=e.clientY-(r.top+r.height/2);
+      a.style.transform='translate('+(x*0.35).toFixed(1)+'px,'+(y*0.45).toFixed(1)+'px)';
+    });
+    a.addEventListener('mouseleave',function(){ a.style.transform='translate(0,0)'; });
+  });
+})();
+(function(){
+  var hero=document.getElementById('hero'); var bg=hero&&hero.querySelector('.scene-bg');
+  if(!bg||!('IntersectionObserver' in window))return;
+  new IntersectionObserver(function(es){ es.forEach(function(e){ bg.style.animationPlayState=e.isIntersecting?'running':'paused'; }); },{threshold:0}).observe(hero);
+})();
+(function(){
+  function close(){ var m=document.getElementById('revModal'); if(m){m.classList.remove('open');document.body.style.overflow='';} }
+  document.querySelectorAll('.rev-more').forEach(function(b){
+    b.addEventListener('click',function(){ var modal=document.getElementById('revModal'); if(!modal)return; var full=b.parentElement.querySelector('.rev-full'); if(full){ modal.querySelector('.revmodal-content').innerHTML=full.innerHTML; modal.classList.add('open'); document.body.style.overflow='hidden'; } });
+  });
+  document.addEventListener('click',function(e){ if(e.target&&(e.target.id==='revModal'||e.target.classList.contains('revmodal-close'))) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+})();
+(function(){
+  var rev=document.querySelector('.reviews'); if(!rev)return;
+  var track=rev.querySelector('.gal-track'); if(!track)return;
+  var items=[].slice.call(track.children); if(items.length<2)return;
+  var dots=document.createElement('div'); dots.className='rev-dots';
+  items.forEach(function(it,i){ var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Go to item '+(i+1)); b.addEventListener('click',function(){ track.scrollTo({left:it.offsetLeft,behavior:'smooth'}); }); dots.appendChild(b); });
+  track.parentNode.appendChild(dots);
+  var btns=dots.querySelectorAll('button');
+  function upd(){ var sl=track.scrollLeft, bi=0, bd=Infinity; items.forEach(function(it,i){ var d=Math.abs(it.offsetLeft-sl); if(d<bd){bd=d;bi=i;} }); btns.forEach(function(b,i){ b.classList.toggle('on', i===bi); }); }
+  track.addEventListener('scroll',upd,{passive:true}); upd();
+})();
+(function(){
+  // cinematic-break "See more" accordion
+  document.querySelectorAll('.cinbreak .cb-readmore').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var more=btn.nextElementSibling; if(!more||!more.classList.contains('cb-more'))return;
+      var open=more.classList.toggle('open');
+      btn.textContent=(open?'See less':'See more');
+    });
+  });
+})();
+(function(){
+  // dot pagination for the estate + tents carousels (matches the reviews style)
+  document.querySelectorAll('.gallery:not(.reviews)').forEach(function(g){
+    var track=g.querySelector('.gal-track'); if(!track)return;
+    var items=[].slice.call(track.children); if(items.length<2)return;
+    var dots=document.createElement('div'); dots.className='rev-dots';
+    items.forEach(function(it,i){ var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Go to slide '+(i+1)); b.addEventListener('click',function(){ track.scrollTo({left:it.offsetLeft,behavior:'smooth'}); }); dots.appendChild(b); });
+    track.parentNode.appendChild(dots);
+    var btns=dots.querySelectorAll('button');
+    function upd(){ var sl=track.scrollLeft, bi=0, bd=Infinity; items.forEach(function(it,i){ var d=Math.abs(it.offsetLeft-sl); if(d<bd){bd=d;bi=i;} }); btns.forEach(function(b,i){ b.classList.toggle('on', i===bi); }); }
+    track.addEventListener('scroll',upd,{passive:true}); window.addEventListener('resize',upd); setTimeout(upd,60);
+  });
+})();
+(function(){
+  var body=document.getElementById('applyBody'), toggle=document.getElementById('applyToggle'); if(!body)return;
+  function openApply(){ body.hidden=false; if(toggle) toggle.style.display='none'; }
+  if(toggle) toggle.addEventListener('click',openApply);
+  document.querySelectorAll('a[href="#apply"]').forEach(function(a){ a.addEventListener('click',openApply); });
+  if(location.hash==='#apply') openApply();
+})();
+</script>
+<div class="revmodal" id="revModal"><div class="revmodal-card"><div class="revmodal-content"></div><button class="revmodal-close">Close</button></div></div>
+<script>
+// email chooser: never auto-open the default mail app
+(function(){
+  var sheet=document.getElementById('mailSheet');
+  document.querySelectorAll('.email-open').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();sheet.hidden=false;});
+  });
+  document.getElementById('msClose').addEventListener('click',function(){sheet.hidden=true;});
+  sheet.addEventListener('click',function(e){if(e.target===sheet)sheet.hidden=true;});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')sheet.hidden=true;});
+  var copyBtn=document.getElementById('msCopy');
+  copyBtn.addEventListener('click',function(){
+    navigator.clipboard.writeText('pedralva.retreat@protonmail.com').then(function(){
+      document.getElementById('msCopyState').textContent='copied';
+      setTimeout(function(){sheet.hidden=true;document.getElementById('msCopyState').textContent='tap to copy';},900);
+    });
+  });
+})();
+// apply form: AJAX submit + inline thank-you (no generic Netlify page)
+(function(){
+  var form=document.querySelector('form[name="apply"]');
+  if(!form)return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var btn=form.querySelector('.apply-btn');
+    btn.disabled=true;btn.style.opacity='.6';
+    fetch('https://formsubmit.co/ajax/muluc33@gmail.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)})
+      .then(function(r){
+        if(!r.ok)throw new Error('status '+r.status);
+        form.hidden=true;
+        var ok=document.getElementById('applySuccess');
+        ok.hidden=false;
+        ok.scrollIntoView({behavior:'smooth',block:'center'});
+      })
+      .catch(function(){
+        btn.disabled=false;btn.style.opacity='';
+        alert('Something went wrong sending your application. Please try again, or email pedralva.retreat@protonmail.com.');
+      });
+  });
+})();
+</script>
+</body>
+</html>
